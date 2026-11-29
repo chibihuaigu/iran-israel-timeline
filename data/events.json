@@ -1,9 +1,265 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 18:36:03",
-  "total_days": 182,
-  "total_events": 571,
+  "extracted_at": "2026-11-29 18:38:44",
+  "total_days": 189,
+  "total_events": 581,
   "events": [
+    {
+      "date_id": "d189",
+      "date_label": "9月5日",
+      "events": [
+        {
+          "time": "下午",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "美军击毁三艘伊朗油轮，伊朗称击中六艘涉美船只",
+          "content": "9月5日，美军中央司令部称，伊朗革命卫队向一艘美国航母和一艘导弹驱逐舰发射多枚弹道导弹，均被规避，无美方人员受伤；美军随后在哈尔克岛附近、贾斯克附近和阿曼湾击毁三艘伊朗油轮，称其属于资助革命卫队及其代理人的影子船队。伊朗国家电视台称，革命卫队反击并击中三艘未授权通过海峡的油轮和三艘涉美船只。伊朗外交部称美方行为是战争罪。英国海事贸易行动办公室称，多艘商船遭致瘫射击，无法确认伤亡或环境影响。[日期核验: 美联社/BBC/CNN 9月5日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-us-war-oil-tankers-b3650799901c56a6deeca962cbaa4109",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.bbc.com/news/articles/cj64rrne643o",
+              "name": "BBC",
+              "priority": 1
+            },
+            {
+              "url": "https://www.cnn.com/2026/09/05/middleeast/iran-us-tanker-kharg-intl",
+              "name": "CNN",
+              "priority": 2
+            }
+          ],
+          "star": true
+        }
+      ]
+    },
+    {
+      "date_id": "d188",
+      "date_label": "9月4日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗连续第二日袭击阿联酋、科威特和约旦美军基地",
+          "content": "9月4日，伊朗继续对阿联酋、科威特和约旦境内的美军目标发动无人机和导弹袭击，称这是对美军袭击伊朗的报复。美国国防官员称，袭击未击中任何美军基地，所有人员安全。分析人士认为，伊朗强硬派主导决策层，对战争现状不满，正试图通过军事手段改变战局走向，尤其是迫使美国承认伊朗对霍尔木兹海峡的控制。[日期核验: 战争研究所 9月4日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-september-4-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "sanction-tag",
+          "title": "美国柴油均价升至每加仑5.85美元",
+          "content": "9月4日，美国柴油平均价格升至每加仑5.85美元，去年同期为3.71美元。据GasBuddy分析师数据，劳动节周末汽油均价预计达到每加仑4.03美元，将创该假期历史新高。分析人士称，霍尔木兹海峡通行受阻与美国炼油厂产能利用率接近98%，共同推高成品油价格。[日期核验: BBC 9月5日]",
+          "major": false,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.bbc.com/news/articles/cj64rrne643o",
+              "name": "BBC",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d187",
+      "date_label": "9月3日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗袭击科威特与阿联酋美军基地，美方否认基地被击中",
+          "content": "9月3日，伊朗陆军称对科威特艾哈迈德·贾比尔空军基地和阿联酋明哈德空军基地发动导弹和无人机袭击，目标包括卫星通信系统、装备仓库、战机机库和雷达阵地，称这是对美军袭击伊朗的报复。科威特称防空系统拦截来袭导弹和无人机，谴责伊朗\"公然侵犯\"主权；阿联酋称未遭袭击。一名美国国防官员称，没有美军基地被击中，所有美军人员安全。美方同时表示正在调查9月1日伊朗婚礼现场遇袭事件。[日期核验: 美联社/法国24 9月3日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-iran-hormuz-washington-september-3-2026-6b5f8c2e6153fa199cbdb567acef6806",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.france24.com/en/middle-east/20260903-iran-hits-us-targets-as-washington-says-probing-wedding-strike",
+              "name": "法国24",
+              "priority": 1
+            }
+          ],
+          "star": true
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "以军称清除真主党阿里·塔希尔岭地下设施",
+          "content": "9月3日，以色列国防军宣布，经过数月围困，已清除黎巴嫩纳巴蒂耶地区阿里·塔希尔岭下一处真主党大型地下设施。以军称该设施使真主党能够袭击黎南部以军和以色列北部居民点。真主党未立即回应。自6月黎以停火框架生效以来，以军仍在黎南部保持军事存在，并几乎每日发动袭击。[日期核验: 战争研究所 9月3日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-september-3-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d186",
+      "date_label": "9月2日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗连续袭击科威特、约旦、巴林和伊拉克美军基地",
+          "content": "9月2日，伊朗军队对科威特、约旦、巴林和伊拉克境内的美军设施发动导弹和无人机袭击，作为对美军9月1日空袭的报复。革命卫队称打击了科威特阿里·萨利姆空军基地的美军指挥官驻地，巴林和约旦称拦截多枚来袭弹药，伊拉克库尔德地区埃尔比勒的美军设施也遭袭击。美方未报告美军人员伤亡。[日期核验: 战争研究所 9月3日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-september-3-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d185",
+      "date_label": "9月1日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "美军大规模空袭伊朗南部，伊朗反击约旦、巴林、伊拉克美军基地",
+          "content": "9月1日，美军中央司令部对伊朗南部发动新一轮空袭，目标包括防空阵地、雷达系统、海上资产、布雷能力和通信设施，伊朗媒体称锡里克、科纳拉克、阿巴斯港、贾斯克、阿萨卢耶、阿瓦士和格什姆岛均遭打击。伊朗革命卫队随后向约旦、巴林、伊拉克和科威特的美军设施发射导弹和无人机；约旦称拦截13枚导弹中的10枚，美方称无人员伤亡。伊朗称美军击中霍尔木兹甘省库赫斯塔克一处正在举行婚礼的民宅，造成至少5人死亡、60余人受伤，其中包括儿童；美方称正在调查。[日期核验: 路透社/美联社/半岛电视台 9月1日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/world/middle-east/iran-urges-us-comply-with-interim-deal-after-trump-threatens-further-strikes-2026-09-01/",
+              "name": "路透社",
+              "priority": 1
+            },
+            {
+              "url": "https://apnews.com/article/iran-us-strikes-ad84a64884aedbbd1e5914182bb3cd8d",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/9/1/us-military-says-launching-new-attacks-on-iran",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "sanction-tag",
+          "title": "国际油价单日上涨逾4美元，收于五周高位",
+          "content": "9月1日，美伊恢复大规模交火后，国际油价单日上涨逾4美元，收于五周高位。布伦特原油和西得克萨斯中质原油均录得明显涨幅。市场担忧霍尔木兹海峡通行再度受阻，并担心冲突扩大到海湾产油国。[日期核验: 路透社 9月1日]",
+          "major": false,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/world/middle-east/iran-urges-us-comply-with-interim-deal-after-trump-threatens-further-strikes-2026-09-01/",
+              "name": "路透社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d184",
+      "date_label": "8月31日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "两艘油轮在驶离霍尔木兹海峡时遇袭",
+          "content": "8月31日，两艘油轮在驶离霍尔木兹海峡时遭到袭击。路透社称，这是美伊恢复交火后针对商船的最新攻击。美军中央司令部同日称，其部队在拉拉克岛摧毁了伊朗准备用于布雷的两处火箭发射装置。伊朗方面则称，已对相关袭击作出回应。[日期核验: 路透社 9月1日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/world/middle-east/iran-urges-us-comply-with-interim-deal-after-trump-threatens-further-strikes-2026-09-01/",
+              "name": "路透社",
+              "priority": 1
+            },
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-august-31-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "major-tag",
+          "title": "8月31日霍尔木兹石油通行量达1700万桶，创开战以来新高",
+          "content": "8月31日，美国能源部长赖特称，当日通过霍尔木兹海峡的油轮运载石油超过1700万桶，为美以伊战争爆发以来最高水平，接近战前2025年第四季度日均2160万桶的水平。美国官员称，9月1日约有40艘载运数百万桶石油的船舶通过海峡。美国能源信息署8月10日估计，2026年第二季度经海峡的石油日均流量仅为490万桶。分析人士认为，通行量回升表明伊朗阻止商船使用南部航线的能力正在下降。[日期核验: 战争研究所 9月2日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-september-2-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d183",
+      "date_label": "8月30日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "美军空袭伊朗拉拉克岛，一个月军事平静被打破",
+          "content": "8月30日，美军中央司令部对伊朗南部拉拉克岛发动空袭，称击中两处准备向霍尔木兹海峡布设水雷的伊朗火箭发射装置。这是自7月底以来美伊首次直接交火，结束了约一个月的相对平静。伊朗随后向约旦境内一座驻有美军的基地发射弹道导弹，约旦军方称拦截了13枚导弹中的10枚，其余落入无人区，无人员伤亡。美方称无人员伤亡或重大损失。全球油价应声上涨。[日期核验: 美联社/半岛电视台 9月1日报道]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-us-strikes-ad84a64884aedbbd1e5914182bb3cd8d",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/9/1/us-military-says-launching-new-attacks-on-iran",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ],
+          "star": true
+        }
+      ]
+    },
     {
       "date_id": "d182",
       "date_label": "8月29日",
@@ -96,36 +352,15 @@
       "events": [
         {
           "time": "全天",
-          "category": "外交",
+          "category": "军事",
           "tag": "major-tag",
-          "title": "卡塔尔首相访问德黑兰，推动美伊复谈",
-          "content": "8月27日，卡塔尔首相兼外交大臣穆罕默德访问德黑兰，分别会见伊朗总统佩泽希齐扬、外长阿拉格齐、议长加利巴夫和最高国家安全委员会秘书雷扎伊。卡塔尔外交部称，双方讨论了地区局势、缓和紧张与创造对话条件，以及包括霍尔木兹海峡临时联合航道和联合扫雷项目在内的临时框架。特朗普同日称，美国\"不急于\"与伊朗谈判，\"不想和他们谈，也不打算会面\"。伊朗坚持，海峡重开的前提是美国解除封锁、取消制裁并解冻资产。[日期核验: 路透社/半岛电视台 8月27日]",
-          "major": true,
-          "verification_status": "verified",
-          "sources": [
-            {
-              "url": "https://www.reuters.com/world/middle-east/qatar-pm-visit-tehran-pursue-mediation-efforts-2026-08-26/",
-              "name": "路透社",
-              "priority": 1
-            },
-            {
-              "url": "https://www.aljazeera.com/news/2026/8/27/iran-qatar-hold-hormuz-talks-amid-intl-hopes-dialogue-with-us-will-resume",
-              "name": "半岛电视台",
-              "priority": 1
-            }
-          ]
-        },
-        {
-          "time": "全天",
-          "category": "经济",
-          "tag": "major-tag",
-          "title": "伊朗汽油缺口达每日1500万升，加油站排长队",
-          "content": "8月27日，据美国战争研究所报告，美国海军封锁、乌克兰对俄罗斯炼油设施的打击以及里海供应通道受阻，共同压缩了伊朗的成品油进口。消息人士称，伊朗汽油缺口约为每日1500万升，尚未找到替代供应，已动用燃料储备满足国内需求。西方媒体近日报道，伊朗全国加油站出现长队和停业。伊朗决策层仍拒绝在核心要求上让步。[日期核验: 战争研究所 8月27日报告]",
+          "title": "美军称已清除霍尔木兹海峡国际航道水雷",
+          "content": "8月27日，美国中央司令部司令库珀宣布，美军已清除伊朗此前在霍尔木兹海峡国际公认分道通航制水域布设的水雷。此举直接挑战伊朗关于海峡处于关闭状态的说法。伊朗革命卫队此前把水雷威胁作为迫使船舶进入伊朗领水、从而接受伊朗规章和收费的手段。分析人士称，清除水雷后，伊朗维持海峡关闭叙事的能力受到削弱，可能采取其他方式重新展示控制权。[日期核验: 战争研究所 8月31日报告]",
           "major": true,
           "verification_status": "single_authoritative",
           "sources": [
             {
-              "url": "https://understandingwar.org/research/middle-east/iran-update-august-27-2026/",
+              "url": "https://understandingwar.org/research/middle-east/iran-update-august-31-2026/",
               "name": "战争研究所",
               "priority": 1
             }
