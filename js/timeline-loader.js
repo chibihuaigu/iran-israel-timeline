@@ -401,6 +401,15 @@ function updateDashboard(dashboardData, eventsData = null) {
         }
     }
 
+    // 更新 currentStatus（当前战局一句话状态）
+    const currentStatusEl = document.getElementById('currentStatus');
+    const currentStatusTextEl = document.getElementById('currentStatusText');
+    if (currentStatusEl && currentStatusTextEl && dashboardData.currentStatus && dashboardData.currentStatus.phase) {
+        const cs = dashboardData.currentStatus;
+        currentStatusTextEl.textContent = `${cs.phase} · ${cs.summary || ''}`;
+        currentStatusEl.style.display = 'inline-flex';
+    }
+
     // 更新 warDaysSub（冲突天数副标题，显示停火信息）
     const warDaysSubEl = document.getElementById('warDaysSub');
     if (warDaysSubEl && dashboardData.ceasefireInfo) {
