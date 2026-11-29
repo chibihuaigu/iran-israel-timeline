@@ -1,9 +1,259 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 18:55:07",
-  "total_days": 217,
-  "total_events": 623,
+  "extracted_at": "2026-11-29 18:56:49",
+  "total_days": 224,
+  "total_events": 634,
   "events": [
+    {
+      "date_id": "d224",
+      "date_label": "10月10日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞袭击利雅得国际机场，12死300余伤",
+          "content": "10月10日，胡塞武装袭击沙特首都利雅得的国王哈立德国际机场，一枚导弹击中航站楼，造成12人死亡、300多人受伤，一架沙特航空客机受损。这是本周胡塞对沙特机场的又一次袭击；沙特领导的联军称已摧毁136个胡塞目标，并称曼德海峡已无胡塞武装。特朗普称，正在\"很快\"决定是否加入沙特对胡塞的打击。[日期核验: 美联社/海湾时报/卫报 10月10日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/lebanon-flights-saudi-sudan-october-10-2026-a5f40b5e0ab08ae8128db5ed749114d8",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-lebanon-war-live-updates-october-10-2026",
+              "name": "海湾时报",
+              "priority": 1
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/oct/10/yemen-government-allied-forces-recapture-bab-al-mandab-strait-houthis-taiz",
+              "name": "卫报",
+              "priority": 1
+            }
+          ],
+          "star": true
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "military-tag",
+          "title": "五角大楼将美军中东死亡人数上调至21人",
+          "content": "10月10日，美国国防部将美军在中东对伊行动中的官方死亡人数从19人上调至21人，新增两例为非战斗死亡，其中包括3月6日在科威特因医疗事件死亡的纽约警察局警官、陆军国民警卫队少校达维乌斯。五角大楼称正努力使统计更全面，涵盖所有在中东死亡的美军人员。[日期核验: 美联社/华盛顿邮报 10月10日]",
+          "major": false,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/lebanon-flights-saudi-sudan-october-10-2026-a5f40b5e0ab08ae8128db5ed749114d8",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.washingtonpost.com/national-security/2026/10/10/pentagon-raises-official-toll-troops-killed-during-war-with-iran-21/",
+              "name": "华盛顿邮报",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d223",
+      "date_label": "10月9日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "也门政府军夺回佩里姆岛与曼德海峡周边",
+          "content": "10月9日，也门政府军称已完全控制曼德海峡和佩里姆岛，包括\"南方巨人旅\"和\"国家盾牌\"部队在拉赫季省阿拉迪半岛及佩里姆岛清剿胡塞武装。沙特驻也门大使贾比尔称，曼德海峡已\"清除胡塞残余\"；胡塞否认失守，称击毁22辆装甲车。此次反攻使胡塞失去距海峡最近的阵地，但胡塞仍可从荷台达沿岸和哈尼什群岛威胁航运。[日期核验: 战争研究所/卫报 10月9-10日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-9-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/oct/10/yemen-government-allied-forces-recapture-bab-al-mandab-strait-houthis-taiz",
+              "name": "卫报",
+              "priority": 1
+            }
+          ],
+          "star": true
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗革命卫队称击中液化石油气船，海峡袭击持续",
+          "content": "10月9日，伊朗革命卫队称在霍尔木兹海峡\"非法航线\"上击中液化石油气船\"NV阳光\"号，称其发动机舱和推进系统起火。英国海事贸易行动办公室称，一艘船在阿联酋以西13海里处被不明弹药击中并起火，火势已扑灭。革命卫队警告，今后对\"违规船舶\"的处置将不限于霍尔木兹海峡，将在整个地区追查。[日期核验: 全球安全 10月10日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://globalsecurity.org/military/ops/iran-war-20261010.htm",
+              "name": "全球安全",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d222",
+      "date_label": "10月8日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "也门政府军夺取俯瞰红海沿岸的山区要地",
+          "content": "10月8日，也门政府军夺取俯瞰红海沿岸平原的山区要地，为继续反攻和向北推进创造条件。胡塞武装仍能威胁政府军对贾巴尔卡赫布地区的控制，并同时在沿岸平原增援、试图破坏政府军的集结与部署。[日期核验: 战争研究所 10月8日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-8-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "特朗普称中期选举前不攻击伊朗，美媒称五角大楼已备三日打击方案",
+          "content": "10月8日，特朗普在社交媒体称，美国\"不会在11月3日中期选举前的任何时候\"攻击伊朗，对伊朗港口的海军封锁\"仍然完全有效\"。此前《纽约时报》报道，五角大楼已受命准备一项为期约三天的对伊打击方案，目标包括无人机和导弹设施、能源设施和军事领导层；特朗普已多次否决重大军事方案。[日期核验: 美联社/全球安全 10月8-10日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/trump-iran-midterms-strikes-sanctions-f5481939341ce51a5a3841498b030260",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://globalsecurity.org/military/ops/iran-war-20261010.htm",
+              "name": "全球安全",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d221",
+      "date_label": "10月7日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞在塔伊兹推进，包围塔伊兹市",
+          "content": "10月7日，胡塞武装在塔伊兹省向北和向东推进，夺取了包围塔伊兹市政府军的阵地。美国战争研究所称，也门政府军近期的反攻未能吸引足够胡塞预备队，反而暴露出各派系协调不足。胡塞还袭击了沙特和国际社会向也门政府运送物资的努力。[日期核验: 战争研究所 10月7日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-7-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d220",
+      "date_label": "10月6日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞暂稳红海沿岸战线，也门政府军北进受阻",
+          "content": "10月6日，据美国战争研究所报告，胡塞武装已阻止也门政府军在红海沿岸平原的进一步推进，暂时稳住了战线。美国战争研究所据此调整了此前\"胡塞在沿岸平原正在崩溃\"的判断。分析人士称，也门政府军若要在沿岸平原继续北进，需要先在沿岸平原以东山区取得反攻突破。[日期核验: 战争研究所 10月6日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-6-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d219",
+      "date_label": "10月5日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "沙特海空军打击胡塞海上资产，胡塞阻止也门政府军北进",
+          "content": "10月5日，沙特海军和空军打击胡塞武装的军事与海上资产，这些资产可能被用于袭击曼德海峡航运。此次行动是沙特与也门政府军更广泛攻势的一部分。同日，胡塞武装在红海沿岸平原阻止了也门政府军的进一步北进，双方均在巩固阵地、增派增援。美国战争研究所称，暂时停顿为双方提供了集结兵力、加强防御的时间。[日期核验: 战争研究所 10月6日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-6-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d218",
+      "date_label": "10月4日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "伊朗称七条件满足前海峡不重开，美方已提出反建议",
+          "content": "10月4日，伊朗议长卡利巴夫称，在美国满足伊朗基于《伊斯兰堡备忘录》提出的七项条件之前，霍尔木兹海峡不会重开；他称美方近日通过调解人提出了一些建议，但\"拖延时间和单方面发号施令的时代已经结束\"。伊朗外长阿拉格齐同日对驻德黑兰外国使节称，这场战争\"没有军事解决方案\"，只有基于公正的谈判才能结束；若美国再次动武，伊朗的回应将\"比以往更强烈\"。伊朗副外长加里巴巴迪称，美方对伊朗方案的意见正在国内审议。[日期核验: 半岛电视台/美联社 10月4日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/10/4/iran-says-strait-of-hormuz-to-remain-closed-until-us-meets-conditions",
+              "name": "半岛电视台",
+              "priority": 1
+            },
+            {
+              "url": "https://apnews.com/article/israel-yemen-houthis-iran-gaza-hormuz-a37b24d446b3066d3b17441ac5bb0264",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "也门政府宣布对胡塞发动大规模军事行动",
+          "content": "10月4日，也门国际承认政府宣布对胡塞武装发动大规模军事行动，目标是\"收复剩余领土\"。总统领导委员会主席阿里米在沙特发表讲话，呼吁国际社会支持；沙特军方发言人称沙特保留采取一切必要措施遏制胡塞的权利。此前胡塞武装在塔伊兹市郊推进，并扰乱连接塔伊兹与亚丁的主要公路。胡塞称也门政府军空袭了萨那和萨达省。[日期核验: 美联社 10月4日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/israel-yemen-houthis-iran-gaza-hormuz-a37b24d446b3066d3b17441ac5bb0264",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "date_id": "d217",
       "date_label": "10月3日",
