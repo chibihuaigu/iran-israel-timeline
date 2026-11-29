@@ -1,9 +1,269 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 19:08:42",
-  "total_days": 266,
-  "total_events": 700,
+  "extracted_at": "2026-11-29 19:11:23",
+  "total_days": 274,
+  "total_events": 712,
   "events": [
+    {
+      "date_id": "d274",
+      "date_label": "11月29日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗称海峡在条件满足前继续关闭，特朗普称给伊朗\"变聪明\"的机会",
+          "content": "11月29日，伊朗陆军司令哈塔米称，在美国接受伊朗条件前，伊朗将继续限制霍尔木兹海峡通行，并称这是\"神圣而坚定的使命\"。伊朗海军司令伊拉尼称，海峡将保持关闭，直到敌人尊重伊朗。特朗普称，美国\"随时\"可以宣布胜利，但正在给伊朗\"变聪明的机会\"，并称谈判代表是\"职业踢踏舞者\"，暗示可能给伊朗到新年为止的时间达成协议。[日期核验: ABC新闻/CBS新闻 11月29日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
+              "name": "ABC新闻",
+              "priority": 2
+            },
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗称美军无人机袭击渔船，油轮继续触雷起火",
+          "content": "11月29日，伊朗军方称一架美军无人机在南部锡里克附近袭击一艘载有3人的渔船，2人获救送医，另1人失踪，救援仍在进行。此前数小时，伊朗海军称一艘油轮在霍尔木兹海峡触雷起火。沙特领导的联军继续空袭也门萨那，胡塞称过去24小时萨那等地遭86次空袭。沙特称拦截5枚胡塞导弹，包括射向利雅得的巡航导弹。[日期核验: 半岛电视台/海湾新闻 11月29日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d273",
+      "date_label": "11月28日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗称三艘油轮进入限制区，美军否认林肯号被击中",
+          "content": "11月28日，伊朗陆军海军称三艘\"违规\"油轮进入海峡以东限制区，其中一艘触雷起火，另外两艘折返。美国中央司令部否认伊朗关于击中\"林肯\"号航母和扣押两艘伊朗油轮的说法，称该航母上月已返回美国，并称美军及伙伴控制海峡、不向船舶收取通行费。伊朗里亚尔跌至约299万兑1美元的历史新低。[日期核验: 半岛电视台/CBS新闻 11月28日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "伊朗称仍通过卡塔尔和巴基斯坦与美交换信息，警告伊拉克勿成美国工具",
+          "content": "11月28日，伊朗驻巴基斯坦大使对CNN称，伊朗与美国仍通过卡塔尔和巴基斯坦交换信息，但速度比以前慢，若袭击重启伊朗还有更多\"惊喜\"。同日，伊朗最高领袖顾问莫赫贝尔警告伊拉克不要成为特朗普的\"工具\"；伊拉克国家安全顾问阿布迪访德黑兰，与伊朗最高国家安全委员会秘书雷扎伊会谈，重申伊拉克不会允许其领土或领空被用于袭击伊朗。伊拉克近期关闭多个非官方边境口岸打击石油走私。[日期核验: 半岛电视台 11月28日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d272",
+      "date_label": "11月27日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗称又一油轮触雷，南部航线通行量下降",
+          "content": "11月27日，伊朗革命卫队称又一艘油轮在霍尔木兹海峡\"未经授权航线\"触雷起火，随行的一艘油轮被迫折返。革命卫队称，近日使用美国支持南部航线的油轮数量\"急剧下降\"，证明伊朗对海峡拥有\"绝对主权\"。船舶追踪公司Kpler称，11月海峡通行量降至每周约147航次，而11月初为217航次。[日期核验: 半岛电视台/CBS新闻 11月27-29日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d271",
+      "date_label": "11月26日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "美军击瘫闯封锁货船，科威特防空阵地遇袭致2名意大利人死亡",
+          "content": "11月26日，美军中央司令部称，一架美军战机在阿曼湾用精确弹药击瘫帕劳籍货船\"Pacific Archer\"号，该船从伊朗阿巴斯港出发、无视多次警告试图突破封锁，船员未受伤。中央司令部称，自7月以来已击瘫6艘不服从的商船、引导158艘商船改道。同日，科威特一处防空阵地遭无人机袭击，2名意大利技术人员死亡、1名巴基斯坦人和1名科威特人受伤；伊朗否认参与，联合国秘书长呼吁各方克制。[日期核验: 半岛电视台/CBS新闻 11月26-28日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d270",
+      "date_label": "11月25日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞袭击沙特炼油厂与港口，称\"以港口对港口\"",
+          "content": "11月25日，胡塞武装称袭击了沙特拉斯坦努拉炼油厂、吉达港和吉赞港，以及利雅得金融区，称已建立\"以港口对港口\"的对等规则，以回应沙特对也门荷台达港的袭击。沙特领导的联军称在拉斯坦努拉拦截4架无人机，碎片落地但无人员受伤。沙特民防部门称，24日金融区塔楼遇袭造成11人受伤，并公布了公共投资基金塔楼受损照片。[日期核验: 美联社/路透社 11月25日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-november-25-2026-6995de4ee91278459742a359eeb7439e",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗称两艘油轮在海峡触雷起火，通行量骤降",
+          "content": "11月25日，伊朗革命卫队称两艘油轮在霍尔木兹海峡\"未经授权航线\"触雷，发动机舱起火爆炸，并称这些船只关闭了导航和定位系统。伊朗陆军发言人称，军方部署了新系统并升级现有系统，加强对海峡的监视和控制。船舶追踪公司Kpler称，11月海峡通行量下降，截至11月23日每周仅147航次，而11月初为217航次。[日期核验: 美联社/半岛电视台 11月25日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-november-25-2026-6995de4ee91278459742a359eeb7439e",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/11/25/iran-war-live-houthis-threaten-saudi-ports-over-coalitions-hodeidah-order",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d269",
+      "date_label": "11月24日",
+      "events": [
+        {
+          "time": "晚上",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞无人机袭击利雅得金融区塔楼，11人受伤",
+          "content": "11月24日，胡塞武装无人机袭击利雅得阿卜杜拉国王金融区一栋塔楼，沙特民防部门称造成11人受伤。沙特领导的联军称袭击目标是金融区，并誓言作出强硬回应。胡塞称袭击是对沙特袭击也门荷台达港的报复。这是胡塞首次直接打击沙特首都核心商业区，显示其无人机仍能突破防空。[日期核验: 美联社/纽约时报 11月25日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-november-25-2026-6995de4ee91278459742a359eeb7439e",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d268",
+      "date_label": "11月23日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗称24小时内击落4架美军无人机，海峡一周25艘船遇袭",
+          "content": "11月23日，伊朗革命卫队称过去24小时内击落4架美军MQ-1无人机，开战以来累计击落20架，并警告伊朗领空是\"红线\"。半岛电视台驻德黑兰记者称，11月14日以来海峡及附近已有约25艘油轮遇袭。英国海事贸易行动办公室称，11月12日至18日通过海峡的船舶为263艘，比前一周减少15%，其中油轮37艘，低于前一周的52艘。[日期核验: 半岛电视台 11月22-23日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/22/whats-behind-irans-escalation-of-attacks-in-the-gulf",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "sanction-tag",
+          "title": "国际油价连续第三周下跌",
+          "content": "11月23日，国际油价连续第三周下跌，布伦特原油当周跌3.4%，美国原油跌5.2%。交易员认为，中东石油流量强劲、美国库存上升，抵消了伊朗袭击船只带来的供应担忧。国际能源署称，自战争爆发以来，海湾累计损失28亿桶石油和600亿立方米天然气供应，但冲突也可能促使各国加快电气化，到2035年使全球石油需求下降逾4%。[日期核验: CNBC/半岛电视台 11月22-23日]",
+          "major": false,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.cnbc.com/2026/11/22/saudi-houthi-bahrain-iran-attacks-araghchi-talks.html",
+              "name": "CNBC",
+              "priority": 2
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/22/whats-behind-irans-escalation-of-attacks-in-the-gulf",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d267",
+      "date_label": "11月22日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "巴林与沙特再遭袭击，伊朗称击落美军无人机",
+          "content": "11月22日，巴林称伊朗袭击其一处民用工业设施，造成火灾，1名巴林公民和1名巴基斯坦居民受伤，其中巴方人员伤势稳定、巴籍居民情况危急。伊朗革命卫队称袭击目标是巴林里法和阿瓦利基地的两套美军\"爱国者\"雷达。沙特称拦截胡塞射向利雅得的无人机和射向西部的弹道导弹。伊朗称当天在霍尔木兹海峡以东击落一架美军MQ-1无人机。[日期核验: CNBC/半岛电视台 11月22日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.cnbc.com/2026/11/22/saudi-houthi-bahrain-iran-attacks-araghchi-talks.html",
+              "name": "CNBC",
+              "priority": 2
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/22/whats-behind-irans-escalation-of-attacks-in-the-gulf",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "date_id": "d266",
       "date_label": "11月21日",
