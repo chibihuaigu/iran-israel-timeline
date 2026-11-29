@@ -1,9 +1,312 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 18:38:44",
-  "total_days": 189,
-  "total_events": 581,
+  "extracted_at": "2026-11-29 18:45:08",
+  "total_days": 196,
+  "total_events": 595,
   "events": [
+    {
+      "date_id": "d196",
+      "date_label": "9月12日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊拉克称袭击沙特管道无人机从其境内发射，关闭三个伊朗边境口岸",
+          "content": "9月12日，伊拉克政府称，袭击沙特东西输油管道的无人机从伊拉克迈桑省发射，总理扎伊迪下令调查并解除该省军事行动指挥部指挥官职务，安全部队在靠近伊朗边境的地区发现无人机发射装置。伊拉克随后关闭沙拉姆谢赫、希布和曼达利三个与伊朗的口岸。沙特外交部称袭击来自伊拉克，但为给巴格达处理的机会暂不报复。特朗普称伊朗\"可能就是\"幕后黑手。伊朗支持的伊拉克武装联盟否认参与袭击。[日期核验: 美联社/阿拉伯新闻 9月12日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-yemen-iran-saudi-houthis-12-september-2026-324485fad65647d4a897d5bfdcb7849c",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.jpost.com/middle-east/iran-news/2026-09-12/live-updates-908405",
+              "name": "耶路撒冷邮报",
+              "priority": 2
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "伊朗称与阿曼的谅解不意味着海峡立即重开",
+          "content": "9月12日，伊朗半官方塔斯尼姆通讯社援引一名伊朗消息人士称，伊朗与阿曼达成的谅解并不规定霍尔木兹海峡立即重开，而是为未来重开建立基础；重开完全取决于美国是否满足伊朗条件。伊朗外交部发言人称，伊朗、伊拉克和海湾国家将于9月14日在阿曼举行会议，讨论海峡商业航路。伊朗总统佩泽希齐扬在新德里金砖峰会期间称，伊朗\"不会投降\"，并称美国在打击伊朗民用基础设施。[日期核验: 路透社/耶路撒冷邮报 9月12日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/world/middle-east/iran-oman-understanding-does-not-provide-immediate-reopening-strait-hormuz-2026-09-12/",
+              "name": "路透社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.jpost.com/middle-east/iran-news/2026-09-12/live-updates-908405",
+              "name": "耶路撒冷邮报",
+              "priority": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d195",
+      "date_label": "9月11日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞武装夺取曼德海峡佩里姆岛，沙特空袭莫卡机场",
+          "content": "9月11日，也门胡塞武装夺取曼德海峡中的佩里姆岛（又称马尤恩岛）和西海岸城镇杜巴布，也门政府军与胡塞官员均向美联社证实。佩里姆岛位于曼德海峡中央，将海峡分为两条航道，夺取该岛使胡塞武装能够以更多武器威胁过往船舶。沙特战机同日空袭胡塞武装前一日夺取的莫卡机场，胡塞方面称无损失或伤亡。胡塞武装发表声明，称对沙特\"以升级对升级\"，并称除沙特船只外，红海航运对所有公司安全。[日期核验: 美联社/PBS 9月11日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.pbs.org/newshour/world/yemens-iranian-backed-houthis-seize-an-island-in-a-key-strait-opening-a-new-front-in-the-iran-war",
+              "name": "PBS",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "major-tag",
+          "title": "沙特东西输油管道遭多次袭击后停运",
+          "content": "9月11日，沙特能源部称，在遭到多次袭击后，沙特东西输油管道作为预防措施停运。沙特方面称袭击针对平民和经济设施，造成数人受伤。该管道将沙特东部油田的原油输往红海延布港，是霍尔木兹海峡受阻后沙特维持出口的关键替代路线。国际能源署称，经该管道从红海出口的沙特石油已增加一倍以上。此次停运进一步压缩了全球原油的替代供应。[日期核验: 美联社 9月12日报道]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-yemen-iran-saudi-houthis-12-september-2026-324485fad65647d4a897d5bfdcb7849c",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "sanction-tag",
+          "title": "霍尔木兹海峡通行量降至7艘，10日均值15艘",
+          "content": "9月11日，船舶追踪公司Kpler数据显示，9月10日通过霍尔木兹海峡的船舶降至7艘，前一日为11艘，10日均值为15艘。当日两艘巴拿马型船驶出海峡，五艘船进入，包括一艘装载化肥的巴拿马型船、一艘装载钢材和谷物的小型散货船、一艘装载成品油的中程油轮。数据不含关闭自动识别系统通行的船舶。美伊互袭油轮后，海峡通行量已从8月底的恢复势头明显回落。[日期核验: 路透社 9月11日]",
+          "major": false,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/world/middle-east/hormuz-shipping-traffic-falls-single-digits-data-shows-2026-09-11/",
+              "name": "路透社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d194",
+      "date_label": "9月10日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞武装夺取也门莫卡港，逼近曼德海峡",
+          "content": "9月10日，也门胡塞武装夺取红海沿岸港口城市莫卡，胡塞官员和也门政府军官员均予证实。莫卡距曼德海峡约80公里，是2022年停火以来胡塞武装取得的最大领土进展。居民称胡塞武装人员遍布市区、商铺关门，多名医生逃离医院，大批居民向南逃往亚丁。胡塞武装还控制了塔伊兹省沙基拉地区，该地是也门政府军在荷台达南部的重要补给线。分析人士称，这将增强伊朗在红海航运上的筹码。[日期核验: 美联社/卫报 9月10日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/yemen-iran-houthi-rebels-red-sea-mokha-e4e799701b382799a955969c212800ea",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/sep/10/houthis-seize-key-port-mocha-yemen-red-sea-coast-iran-saudi-arabia-us",
+              "name": "卫报",
+              "priority": 1
+            }
+          ],
+          "star": true
+        }
+      ]
+    },
+    {
+      "date_id": "d193",
+      "date_label": "9月9日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗称袭击10艘船与2艘美军舰，美方否认军舰被击中",
+          "content": "9月9日，伊朗革命卫队称，其海军袭击了两艘美国船只、八艘油轮和十艘\"违规\"通过霍尔木兹海峡的船舶，并向约旦阿兹拉克基地发射20枚弹道导弹，约旦称拦截18枚。美国中央司令部否认美军军舰被击中，称所有袭击均告失败，并称过去一周已击毁10艘伊朗油轮。国际油价自7月以来首次突破每桶100美元。迪拜附近锚地的一艘油轮遭袭，造成1名船员死亡、1人失踪；伊拉克水域一艘载有200万桶燃料油的油轮起火。[日期核验: 路透社/半岛电视台/法国24 9月9日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/world/middle-east/iran-attacks-us-base-jordan-ships-near-hormuz-after-tankers-sunk-2026-09-09/",
+              "name": "路透社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/9/9/us-destroys-five-iranian-tankers-iran-retaliates-with-attacks-on-jordan-base",
+              "name": "半岛电视台",
+              "priority": 1
+            },
+            {
+              "url": "https://www.france24.com/en/middle-east/20260909-iran-and-us-strike-tankers-in-biggest-shipping-attack-since-war-began",
+              "name": "法国24",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "晚上",
+          "category": "核",
+          "tag": "major-tag",
+          "title": "国际原子能机构理事会将伊朗核问题提交安理会",
+          "content": "9月9日，国际原子能机构理事会在维也纳以23票赞成、3票反对、8票弃权通过决议，将伊朗核问题提交联合国安理会，这是20年来首次。决议由美、英、法、德提出，中国、俄罗斯和尼日尔投反对票。决议要求伊朗尽快纠正不遵守保障监督义务的行为，并请总干事向安理会和联合国大会报告。伊朗自2025年6月美以空袭核设施以来一直拒绝核查人员进入受影响设施，机构无法核实其约440.9公斤丰度60%浓缩铀的现状。伊朗称决议是政治工具，没有法律依据。[日期核验: 美联社/国际原子能机构 9月9日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/un-iran-atomic-watchdog-security-council-607ecdffcd8ef88ddf8f33041e86b720",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d192",
+      "date_label": "9月8日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "military-tag",
+          "title": "伊朗称俘获美军水下无人机，五角大楼称其早已失联",
+          "content": "9月8日，伊朗革命卫队称在霍尔木兹海峡入口处俘获一架美军水下无人机，伊朗媒体称该航行器为美国安杜里尔公司生产的Dive-LD大型自主水下航行器，可用于反水雷、海底测绘和情报收集。五角大楼发言人称，该无人机一天多前在勘测水域时发生故障，美军已不再掌握其去向，并称其为老旧型号，未收集敏感数据、未携带机密声呐或雷达设备。[日期核验: 路透社 9月8日]",
+          "major": false,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/world/middle-east/iran-says-it-captured-us-submarine-drone-strait-hormuz-2026-09-08/",
+              "name": "路透社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "晚上",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "美军击毁5艘伊朗油轮，回应伊朗两日内两次导弹袭击美舰",
+          "content": "9月8日，美军中央司令部称，伊朗革命卫队在过去两天内两次向一艘美国海军军舰发射弹道导弹，均被规避；美军随后在阿曼湾击毁\"卡维兹\"\"查米纳尔\"\"地平线1号\"\"列斯科\"四艘伊朗原油船，并在哈尔克岛附近击毁\"德里亚\"号。美军称，行动前已要求船员弃船。伊朗革命卫队海军则警告科威特和巴林港口的油轮船员立即离船，称这些船舶可能因两国协助美军而遭打击。伊朗同日向约旦发射约20枚弹道导弹，约旦称拦截18枚。美方称无人员伤亡。[日期核验: 美联社/路透社 9月8日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-iran-us-hormuz-yemen-houthi-lebanon-israel-saudi-3a2a047784c920cadf6e3911bb8969ac",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.reuters.com/business/energy/us-military-says-it-destroyed-five-iranian-oil-carriers-after-attempted-missile-2026-09-08/",
+              "name": "路透社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "凌晨",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞武装袭击沙特南部石油设施，致至少73人受伤",
+          "content": "9月8日凌晨，胡塞武装对沙特南部阿卜哈、吉赞、纳季兰和哈米斯穆谢特等地的\"民用和经济设施\"发动无人机和导弹袭击，引燃多处石油设施和公用设施，造成至少73人受伤。沙特领导的联军称袭击针对平民和经济目标。这是胡塞武装自7月宣布对沙特海上封锁以来对沙特境内最大规模的一次打击，也门内战有重回全面战争之势。[日期核验: 美联社 9月8日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-iran-us-hormuz-yemen-houthi-lebanon-israel-saudi-3a2a047784c920cadf6e3911bb8969ac",
+              "name": "美联社",
+              "priority": 1
+            }
+          ],
+          "star": true
+        }
+      ]
+    },
+    {
+      "date_id": "d191",
+      "date_label": "9月7日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗宣传\"卡西姆·巴西尔\"导弹，称可先发制人",
+          "content": "9月7日，伊朗国家媒体集中报道\"卡西姆·巴西尔\"固体燃料弹道导弹，称其射程和精度均有提升、可携带半吨重弹头，是伊朗防御战略的\"转折点\"。报道称，伊朗将对任何威胁\"在其实施之前就采取行动\"。此前一天，伊朗最高国家安全委员会秘书雷扎伊称，伊朗已用新型导弹\"测试\"了美国军舰，但无法确认测试的就是该型导弹。美方称，美军舰船成功规避了伊朗的导弹攻击，无人员伤亡。[日期核验: 美联社 9月7日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-strait-hormuz-war-washington-shipping-missile-563212b3d68eb50ac3e16e18dd2e6e01",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "伊朗称与阿曼的霍尔木兹航路谈判进入最后阶段",
+          "content": "9月7日，伊朗外交部发言人称，伊朗与阿曼关于霍尔木兹海峡安全航路的谈判已进入\"最后阶段\"，双方将在未来数日内把安全航路向负责航运安全的联合国机构登记。伊朗方面称，新航路属于临时安排，海峡是否重开仍取决于美国是否解除封锁、取消制裁并停止威胁。同日，美国白宫称海峡\"完全开放\"并由美国海军控制，美军已引导94艘商船改道、使3艘失去动力。[日期核验: 美国国家公共电台/美联社 9月7日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.npr.org/2026/09/07/nx-s1-5959706/strikes-between-u-s-and-iran-continue-as-they-vie-for-control-of-strait-of-hormuz",
+              "name": "美国国家公共电台",
+              "priority": 1
+            },
+            {
+              "url": "https://apnews.com/article/iran-strait-hormuz-war-washington-shipping-missile-563212b3d68eb50ac3e16e18dd2e6e01",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d190",
+      "date_label": "9月6日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗宣布在波斯湾设立海上\"限制区\"",
+          "content": "9月6日，伊朗最高国家安全委员会秘书雷扎伊宣布，伊朗将在波斯湾设立海上\"限制区\"，范围从霍尔木兹海峡以南的美军封锁线延伸至波斯湾。进入该区域的船舶必须遵守伊朗的通行要求，违规者将被列入\"制裁名单\"，未来通过海峡时可能面临罚款、扣留或没收。雷扎伊称，只要美国海军封锁继续，该区域就将维持。分析人士认为，这是伊朗把海峡内的强制规则向美军封锁线方向扩展。[日期核验: 战争研究所 9月7日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-september-7-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "date_id": "d189",
       "date_label": "9月5日",
@@ -198,7 +501,7 @@
           "category": "军事",
           "tag": "major-tag",
           "title": "两艘油轮在驶离霍尔木兹海峡时遇袭",
-          "content": "8月31日，两艘油轮在驶离霍尔木兹海峡时遭到袭击。路透社称，这是美伊恢复交火后针对商船的最新攻击。美军中央司令部同日称，其部队在拉拉克岛摧毁了伊朗准备用于布雷的两处火箭发射装置。伊朗方面则称，已对相关袭击作出回应。[日期核验: 路透社 9月1日]",
+          "content": "8月31日深夜，两艘载有沙特原油的超级油轮在驶离霍尔木兹海峡时遭不明弹药袭击。沙特国家航运公司巴赫里称，旗下\"西德尔\"号油轮在阿曼穆桑代姆半岛东北约16海里处被击中，2名菲律宾籍船员死亡，另有7人一度下落不明；韩国所有的\"塞内加尔繁荣\"号在附近同时被击中。伊朗革命卫队称，两艘油轮在美国鼓动下走\"非法航线\"并触雷起火。阿曼海军9月7日撤离了\"西德尔\"号16名船员。[日期核验: 路透社/BBC 9月2日]",
           "major": true,
           "verification_status": "verified",
           "sources": [
@@ -210,6 +513,16 @@
             {
               "url": "https://understandingwar.org/research/middle-east/iran-update-august-31-2026/",
               "name": "战争研究所",
+              "priority": 1
+            },
+            {
+              "url": "https://www.bbc.com/news/articles/cx2zxgg4mx9o",
+              "name": "BBC",
+              "priority": 1
+            },
+            {
+              "url": "https://www.reuters.com/world/middle-east/saudi-shipping-company-bahri-says-two-sailors-killed-incident-hormuz-2026-09-02/",
+              "name": "路透社",
               "priority": 1
             }
           ]
