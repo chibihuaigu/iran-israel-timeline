@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 18:38:44",
-  "lastUpdated": "2026-11-29 18:38",
-  "warDays": 190,
+  "extracted_at": "2026-11-29 18:45:08",
+  "lastUpdated": "2026-11-29 18:45",
+  "warDays": 197,
   "ceasefireDays": 40,
   "iranDeaths": "3,684+",
   "israelDeaths": "72",
@@ -20,8 +20,8 @@
     "status": "谈判破裂",
     "statusDetail": "美伊和谈未达成协议，停火面临失效风险"
   },
-  "total_days": 189,
+  "total_days": 196,
   "lebanonDeaths": "4,324+",
   "iranInjured": "27,170+",
-  "total_events": 581
+  "total_events": 595
 }
