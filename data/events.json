@@ -1,9 +1,216 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 19:03:21",
-  "total_days": 245,
-  "total_events": 669,
+  "extracted_at": "2026-11-29 19:05:05",
+  "total_days": 252,
+  "total_events": 678,
   "events": [
+    {
+      "date_id": "d252",
+      "date_label": "11月7日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "美军空袭格什姆岛，伊朗宣布解除导弹射程限制",
+          "content": "11月7日，美军空袭伊朗格什姆岛的防空系统，特朗普称这是\"小规模打击\"，\"他们建了一个小防空装置，我们大约15分钟就摧毁了\"。伊朗称两枚导弹击中格什姆岛苏扎地区，伊军称击落一架美军无人机。同日，伊朗革命卫队发言人穆赫比宣布，伊朗已解除弹道导弹射程2000公里的自我限制，称\"这一限制对我们已经解除\"，并称若决定改变核学说，将做好必要准备。[日期核验: 美联社/半岛电视台/欧洲新闻台 11月7日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-news-november-7-2026-c26759ac66e6c022a3256adeae40c965",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/7/qeshm-island-and-hormuz-hit-as-mediators-try-to-prevent-us-iran-escalation",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ],
+          "star": true
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "美军击瘫违反封锁货船，成立\"铁门特遣队\"",
+          "content": "11月7日，美军在阿曼湾击瘫圣基茨籍货船\"M/V Huda\"号，称其无视多次警告、试图违反对伊朗港口的海上封锁。美国中央司令部称，自7月以来已引导147艘商船改道、击瘫5艘拒绝服从的商船，并摧毁10艘伊朗\"影子船队\"油轮。中央司令部还宣布成立\"铁门特遣队\"，监控伊朗通过陆路边境和里海运输先进武器和两用技术。[日期核验: 美联社 11月7日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-news-november-7-2026-c26759ac66e6c022a3256adeae40c965",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d251",
+      "date_label": "11月6日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "卡塔尔向伊朗提出新提案，核问题仍是最大障碍",
+          "content": "11月6日，卡塔尔向伊朗提出新提案，试图弥合美伊在核问题上的分歧。两名中东政府官员对美联社称，伊朗正在审议提案，但在美国解除港口封锁、取消制裁、解冻资产并停止全地区敌对行动之前，仍不愿就核计划谈判。特朗普称谈判\"取得很大进展\"，\"他们非常想达成协议\"。卡塔尔首相称，过去数周与美国政府合作，防止局势失控。[日期核验: 美联社 11月6日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-news-november-1-2026-b918f44d8f212d7daf7f2f9a98c91a0b",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d250",
+      "date_label": "11月5日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞要求沙特承认其对也门主权",
+          "content": "11月5日，据美国战争研究所报告，胡塞武装正寻求通过要求沙特承认胡塞对也门的主权，来结束沙特在也门的军事介入。分析人士称，一旦沙特承认胡塞政权并停止支持也门政府，胡塞将进一步推进控制整个也门的目标。胡塞还继续在拉赫季省向东南推进，威胁亚丁。[日期核验: 战争研究所 11月5日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-5-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d249",
+      "date_label": "11月4日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "伊朗称美中期选举印证其战略，但不期待政策转向",
+          "content": "11月4日，伊朗领导层称，美国中期选举结果是伊朗军事战略对美国政治造成代价的证据，但不认为美国对伊政策会根本转变。最高领袖穆杰塔巴·哈梅内伊称，若有人指望美国改变行为、或以为对美让步能使其放弃敌意，那是\"严重错误\"。议长加利巴夫称，\"美国人对战争说不，我们认同这一信息\"，并警告若美国政府无视选举结果，\"我们的拒绝将伴随噩梦\"。[日期核验: 美联社/战争研究所 11月4日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/us-iran-midterm-election-f3c48a92df2bd8a658d3e704a7291d11",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-4-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d248",
+      "date_label": "11月3日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "政治",
+          "tag": "political-tag",
+          "title": "美国中期选举：民主党横扫参众两院",
+          "content": "11月3日，美国中期选举结束，民主党横扫参议院和众议院，结束共和党对联邦政府的全面控制。选前民调显示，生活成本和对伊战争是选民最关心的议题；约四分之三受访者称对伊战争是投票的重要因素。特朗普4日承认，伊朗战争推高油价，对共和党失利\"有很大影响\"，但称\"如果重来还会这么做\"。副总统万斯称，\"我们输掉选举的原因是这场战争\"。[日期核验: 美联社/CNBC 11月3-4日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/congress-democratic-blue-wave-midterms-house-senate-9c5c4c5283f58b1ae0786e2f410c21a0",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.cnbc.com/2026/11/04/2026-midterms-trump-economy-iran-war.html",
+              "name": "CNBC",
+              "priority": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d247",
+      "date_label": "11月2日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗试图在格什姆岛附近击落美军飞机",
+          "content": "11月2日，伊朗军队试图在霍尔木兹海峡格什姆岛附近击落一架美军飞机。美国战争研究所称，若伊朗持续尝试击落美军飞机，可能削弱美国保护国际航运的能力。同日，有伊拉克安全和政治消息人士称，伊拉克联邦政府10月31日向巴士拉省部署4个陆军旅，以防止伊朗支持的民兵在美国打击伊朗时袭击科威特。[日期核验: 战争研究所 11月3日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-3-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d246",
+      "date_label": "11月1日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "伊朗称两天方案未定，特朗普称不着急恢复战争",
+          "content": "11月1日，伊朗外长阿拉格齐称，与卡塔尔调解人的谈判仍在继续，\"两天方案\"尚未得出最终结论，伊朗已做好\"防御和外交\"两手准备。伊朗谈判代表团当天在卡塔尔进行第三天磋商。特朗普在万圣节活动上称，美国\"不着急\"恢复战争，但仍有\"一两个目标\"需要处理，\"十分钟就能完成\"。伊朗军方发言人称，若战争重启，将比以往持续更久，结束时间和条件由伊朗决定。[日期核验: 半岛电视台/CNBC 11月1日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/11/1/iran-war-live-araghchi-says-talks-under-way-on-2-day-plan-to-reopen-hormuz",
+              "name": "半岛电视台",
+              "priority": 1
+            },
+            {
+              "url": "https://www.cnbc.com/2026/11/01/iranian-negotiators-in-qatar-to-continue-talks-to-end-war-reuters.html",
+              "name": "CNBC",
+              "priority": 2
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "卡塔尔液化天然气船在波斯湾遇袭，伊朗将英国海空军列为恐怖组织",
+          "content": "11月1日，卡塔尔液化天然气航运公司Nakilat称，其船只\"Al Mayeda\"号在波斯湾被\"不明物体\"击中受损，无船员受伤，也无环境影响，船只仍可运营。卡塔尔外交部谴责袭击，称其威胁航行安全和全球能源供应。同日，伊朗将英国海军、空军列为恐怖组织，并将军情六处列为敌对国家机构，指英国为美以袭击伊朗提供基地和后勤支持。[日期核验: 美联社 11月1日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-news-november-1-2026-b918f44d8f212d7daf7f2f9a98c91a0b",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "date_id": "d245",
       "date_label": "10月31日",
