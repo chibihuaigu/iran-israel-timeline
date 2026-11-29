@@ -1,9 +1,259 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 19:06:45",
-  "total_days": 259,
-  "total_events": 688,
+  "extracted_at": "2026-11-29 19:08:42",
+  "total_days": 266,
+  "total_events": 700,
   "events": [
+    {
+      "date_id": "d266",
+      "date_label": "11月21日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗油轮集结准备突破封锁，卡塔尔调解人再访德黑兰",
+          "content": "11月21日，据报至少14艘伊朗油轮在哈尔克岛附近集结，准备在近日突破美国海军封锁，伊朗副外长加里巴巴迪称封锁是\"战争行为\"，伊朗将采取一切必要措施打破经济围困，并警告若船队遭攻击将作出\"猛烈军事回应\"。同日，卡塔尔代表团在德黑兰与伊朗官员会谈两小时；阿拉格齐称，若美国接受\"合理条件\"，重开海峡\"并不困难\"。特朗普称希望与伊朗达成\"永久协议\"，阻止其获得核武器。[日期核验: 欧洲新闻台/半岛电视台 11月21日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.euronews.com/2026/11/21/iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready-to-break-the-us-blockade",
+              "name": "欧洲新闻台",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/21/iran-says-held-talks-with-qatari-mediators-urges-us-to-accept-conditions",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ],
+          "star": true
+        },
+        {
+          "time": "晚上",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗袭击巴林四个美军基地，多艘油轮遇袭",
+          "content": "11月21日，伊朗向巴林四个美军基地发动两波无人机和弹道导弹袭击，称目标是\"谢赫伊萨\"和\"朱法尔\"等基地，以回应美国侵犯伊朗领空。巴林称拦截多起攻击，谴责\"伊朗侵略\"，一处民用工业区起火，无人员伤亡。美国中央司令部否认伊朗关于击伤一架F-16战机的说法。同日，至少三艘油轮在海峡及附近遇袭，英国海事机构称两艘油轮分别被弹药击中船尾和机舱。[日期核验: 欧洲新闻台/半岛电视台 11月21日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.euronews.com/2026/11/21/iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready-to-break-the-us-blockade",
+              "name": "欧洲新闻台",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/21/tankers-hit-in-strait-of-hormuz-as-iran-tightens-grip-on-shipping",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d265",
+      "date_label": "11月20日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "美方评估伊朗可能尝试突破海军封锁",
+          "content": "11月20日，据美国战争研究所报告，伊朗可能在近日尝试突破美国海军封锁。伊朗油轮若成功穿越封锁，将要么瓦解封锁，要么迫使美国在不利的政治条件下重启战争，并损害美国与海湾盟友的关系。革命卫队圣城旅指挥官加尼据报向卡塔布真主党施压，要求允许伊拉克政府军进入朱尔夫萨赫尔部分地区。[日期核验: 战争研究所 11月20日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-20-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d264",
+      "date_label": "11月19日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "伊拉克政府要求卡塔布真主党撤出朱尔夫萨赫尔",
+          "content": "11月19日，据美国战争研究所报告，伊朗支持的伊拉克民兵卡塔布真主党正面临伊拉克政府要求其撤出巴比伦省朱尔夫萨赫尔的压力。分析人士列出三种可能：最可能是胁迫总理扎伊迪放弃部署军队；较可能是达成部分撤军协议；最危险的是与政府军武装对抗。同日，伊朗政权提议取消情报部长职位的宗教资格要求，试图改革情报与安全部。[日期核验: 战争研究所 11月19日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-19-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d263",
+      "date_label": "11月18日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "海湾国家与巴基斯坦、土耳其加紧外交阻止对伊开战",
+          "content": "11月18日，四名地区官员称，海湾国家、巴基斯坦和土耳其正加速外交努力，阻止以色列总理内塔尼亚胡推动的美国对伊朗联合空袭。官员们担心，新一轮战争将更具破坏性，伊朗及其盟友可能打击美国军事设施以及石油、电力、海水淡化和海底电缆等基础设施。摩萨德局长戈夫曼近日访美，会见中情局局长拉特克利夫和特使威特科夫，加剧了地区盟友的担忧。[日期核验: 美联社 11月18日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-us-kuwait-gulf-attacks-bahrain-b1f0b530cffe951e6fcc1e27b2e1af94",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "凌晨",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗袭击科威特与巴林美军基地，阿联酋油轮遇袭",
+          "content": "11月18日，伊朗军队用无人机袭击科威特阿里·萨利姆空军基地的防空系统和导弹发射平台，并再次袭击巴林；科威特称拦截来袭无人机，巴林称击退多起空中攻击。此前一天，美军战机打击了格什姆岛的伊朗导弹发射场。阿联酋国家石油公司称，其一艘油轮17日在海峡遇袭，1名船员失踪、11人受伤。美国同日撤走\"乔治·华盛顿\"号航母，中东航母数量降至两艘。[日期核验: 美联社/半岛电视台 11月17-18日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-news-iran-bahrain-us-november-18-2026-b71b1d25f3cff987b4b125196ecb4c3a",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/11/18/iran-war-live-kuwait-says-intercepting-hostile-drone-attacks",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d262",
+      "date_label": "11月17日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "内政",
+          "tag": "political-tag",
+          "title": "伊朗向德黑兰等地部署安全力量防范抗议",
+          "content": "11月17日，据美国战争研究所报告，伊朗政权近日向德黑兰、德黑兰省和伊斯法罕部署安全力量，作为应对潜在反政权抗议的预防措施。反政权媒体和革命卫队关联的Telegram频道发布了部署画面。此前伊拉姆省阿卜达南爆发抗议，当地安全部队未使用致命武力，分析人士称政权担心强硬镇压会激化局势。[日期核验: 战争研究所 11月17日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-17-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "美军低调打击格什姆岛导弹发射场，伊朗几乎每日袭击美军基地",
+          "content": "11月17日，美国官员对媒体称，美军近期对伊朗军事目标进行了多次未公开的\"低调\"打击，伊朗则几乎每天都袭击美军基地。一名美国军官称，美军战机17日打击了格什姆岛上一处革命卫队导弹发射场，此前伊朗袭击了巴林的美军雷达。五角大楼未公开承认大多数打击。[日期核验: 战争研究所 11月18日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-18-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d261",
+      "date_label": "11月16日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞加速向亚丁推进",
+          "content": "11月16日，据美国战争研究所报告，也门政府军过度扩张、协调不力，正使胡塞武装加速向亚丁推进，并为胡塞完成对整个也门的控制创造条件。政府军从红海沿岸阵地撤退，只是暂时挫败了胡塞的迂回包围，并未解决其根本脆弱性。胡塞还在拉赫季省贾巴尔哈拉兹附近争夺政府军阵地。[日期核验: 战争研究所 11月16日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-16-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗媒体讨论用解除射程限制打击欧洲与美洲美军基地",
+          "content": "11月16日，伊朗革命卫队下属塔斯尼姆通讯社详细说明，伊朗可如何利用最高领袖取消2000公里导弹射程限制，发展能够打击欧洲美军基地、甚至美国本土的导弹。分析人士称，这一公开讨论意在向美欧施压，表明伊朗的报复范围不再局限于中东。同日，真主党据报向黎巴嫩南部重新部署部分人员和武器。[日期核验: 战争研究所 11月16日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-16-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d260",
+      "date_label": "11月15日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "政治",
+          "tag": "major-tag",
+          "title": "内塔尼亚胡称要\"一劳永逸\"消除伊朗威胁，美三艘航母齐聚中东",
+          "content": "11月15日，以色列总理内塔尼亚胡在组建联合政府的讲话中称，伊朗正再次试图恢复核计划，\"是时候一劳永逸地消除这一威胁\"。同日，美国海军确认\"西奥多·罗斯福\"号航母抵达中东，与\"乔治·H·W·布什\"号和\"乔治·华盛顿\"号会合，美军在中东一度同时部署三个航母打击群。沙特称拦截胡塞射向利雅得的两枚弹道导弹，并在东部省拦截三架无人机。[日期核验: 半岛电视台 11月15日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/11/15/iran-war-live-israel-vows-gaza-offensive-policy-despite-caretaker-status",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "凌晨",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗无人机袭击巴林美军雷达基地",
+          "content": "11月15日，伊朗革命卫队称向巴林里法空军基地的美军防空雷达发射6架无人机，作为对美方\"敌对行动\"的回应。巴林全国发布警报，内政部两次要求民众保持冷静、前往安全地点，军方称拦截多起伊朗空中攻击。这是三天内伊朗第二次声称打击巴林境内美军雷达。伊朗称霍尔木兹海峡仍关闭，美国护航努力失败。[日期核验: 半岛电视台 11月15日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/15/iran-says-it-targets-us-radar-in-bahrain-what-do-we-know",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "date_id": "d259",
       "date_label": "11月14日",
