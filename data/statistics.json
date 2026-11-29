@@ -27,45 +27,45 @@
         {
           "value": "3,684+",
           "source": "HRANA独立核实",
-          "date": "2026-08-08"
+          "date": "2026-11-29"
         },
         {
-          "value": "3,684+",
+          "value": "3,528",
           "source": "伊朗官方",
-          "date": "2026-08-08"
+          "date": "2026-11-29"
         },
         {
-          "value": "3,684+",
+          "value": "6,000+",
           "source": "US/Israel声称（含军人）",
-          "date": "2026-08-08"
+          "date": "2026-11-29"
         }
       ],
-      "lastUpdated": "2026-08-08"
+      "lastUpdated": "2026-11-29"
     },
     "israelDeaths": {
-      "value": "72",
+      "value": "73",
       "confidence": "medium",
       "sources": [
         {
-          "value": "72",
+          "value": "73",
           "source": "Wikipedia/Casualties_of_the_2026_Iran_war",
-          "date": "2026-08-08"
+          "date": "2026-11-29"
         }
       ],
-      "lastUpdated": "2026-08-08"
+      "lastUpdated": "2026-11-29"
     },
     "usDeaths": {
-      "value": "20",
+      "value": "23",
       "confidence": "high",
       "caliber": "驻中东美军在冲突中死亡人数",
       "sources": [
         {
-          "value": "20",
+          "value": "23",
           "source": "Wikipedia/Casualties_of_the_2026_Iran_war",
-          "date": "2026-08-08"
+          "date": "2026-11-29"
         }
       ],
-      "lastUpdated": "2026-08-08"
+      "lastUpdated": "2026-11-29"
     },
     "displaced": {
       "value": "160万+",
@@ -86,52 +86,53 @@
       "lastUpdated": "2026-08-08"
     },
     "lebanonDeaths": {
-      "value": "4,324+",
+      "value": "4,386+",
       "confidence": "medium",
       "caliber": "黎巴嫩境内被以色列打击死亡人数",
       "sources": [
         {
-          "value": "4,324+",
+          "value": "4,386+",
           "source": "黎巴嫩卫生部",
-          "date": "2026-08-08"
+          "date": "2026-11-29"
         },
         {
-          "value": "4,324+",
+          "value": "2,500",
           "source": "IDF声称",
-          "date": "2026-08-08"
+          "date": "2026-11-29"
         },
         {
-          "value": "4,324+",
+          "value": "1,000+",
           "source": "真主党自称",
-          "date": "2026-08-08"
+          "date": "2026-11-29"
         }
       ],
-      "lastUpdated": "2026-08-08"
+      "lastUpdated": "2026-11-29",
+      "disputeDetails": "黎巴嫩卫生部4,386 / IDF声称2,500 / 真主党自称1,000+"
     },
     "iranInjured": {
-      "value": "27,170+",
+      "value": "33,000+",
       "confidence": "medium",
       "caliber": "伊朗境内受伤总人数",
       "hasDispute": true,
-      "disputeDetails": "伊朗官方27,170 / OCHA 33,000 / US/Israel声称15,000",
+      "disputeDetails": "伊朗官方33,000 / OCHA 33,806 / US/Israel声称15,000",
       "sources": [
         {
-          "value": "27,170+",
+          "value": "33,000",
           "source": "伊朗官方",
-          "date": "2026-08-08"
+          "date": "2026-11-29"
         },
         {
-          "value": "27,170+",
+          "value": "33,806",
           "source": "OCHA",
-          "date": "2026-08-08"
+          "date": "2026-11-29"
         },
         {
-          "value": "27,170+",
+          "value": "15,000",
           "source": "US/Israel估计",
-          "date": "2026-08-08"
+          "date": "2026-11-29"
         }
       ],
-      "lastUpdated": "2026-08-08"
+      "lastUpdated": "2026-11-29"
     }
   }
 }
