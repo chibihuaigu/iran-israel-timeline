@@ -18,7 +18,12 @@
     "ceasefireDate": "2026-04-08",
     "ceasefireDays": 40,
     "status": "谈判破裂",
-    "statusDetail": "美伊和谈未达成协议，停火面临失效风险"
+    "statusDetail": "停火已破裂，转为低强度对峙"
+  },
+  "currentStatus": {
+    "phase": "冻结冲突",
+    "summary": "大规模作战已停，封锁与低强度互袭继续；也门为全面战争",
+    "updatedAt": "2026-11-29"
   },
   "total_days": 274,
   "lebanonDeaths": "4,386+",
