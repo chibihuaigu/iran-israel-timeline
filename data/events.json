@@ -1,9 +1,228 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 18:53:08",
-  "total_days": 210,
-  "total_events": 613,
+  "extracted_at": "2026-11-29 18:55:07",
+  "total_days": 217,
+  "total_events": 623,
   "events": [
+    {
+      "date_id": "d217",
+      "date_label": "10月3日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "沙特联军空袭萨那，胡塞袭击利雅得阿美炼油厂",
+          "content": "10月3日，沙特或也门政府军对也门首都萨那发动至少13次空袭，目标包括胡塞的武器专家、导弹和无人机指挥官等高价值目标。胡塞武装则袭击了沙特首都利雅得的阿美炼油厂和延布炼油厂，社交媒体和卫星图像显示储油罐起火、浓烟升起；沙特方面未立即确认损失。胡塞还试图向塔伊兹西部和东部推进，被政府军击退。[日期核验: 战争研究所 10月3日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-3-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ],
+          "star": true
+        },
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "美方称与伊朗会谈有建设性，伊朗称准备大规模新一轮战斗",
+          "content": "10月3日，一名美国官员对半岛电视台称，与伊朗的会谈\"具有建设性\"，但核问题拖慢了协议。伊朗方面称，正为\"大规模新一轮战斗\"做准备，第三艘美国航母\"西奥多·罗斯福\"号正前往中东。伊朗还提出将60%丰度浓缩铀稀释后移交第三方的分阶段方案。阿曼外交大臣在联大呼吁各方保持对话，保障海峡航行安全。[日期核验: 半岛电视台/海湾时报 10月3日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/10/3/iran-war-live-fighting-intensifies-in-yemen-hundreds-killed-or-injured",
+              "name": "半岛电视台",
+              "priority": 1
+            },
+            {
+              "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-lebanon-war-live-updates-october-3-2026",
+              "name": "海湾时报",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d216",
+      "date_label": "10月2日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "沙特准备支持也门政府军反攻红海沿岸",
+          "content": "10月2日，据美国战争研究所报告，沙特正准备支持也门政府军发动反攻，夺回红海沿岸平原被胡塞武装占领的地区。巴基斯坦和土耳其依据8月7日签署的\"麦加协议\"向沙特和也门政府提供防御与进攻性军事支持。沙特与也门政府军继续空袭胡塞前线阵地、增援部队、补给中心和指挥控制设施。[日期核验: 战争研究所 10月2日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-2-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "霍尔木兹海峡两艘油轮遇袭，六天内第六起",
+          "content": "10月2日，英国海事贸易行动办公室称，一枚不明弹药击中一艘正驶出霍尔木兹海峡的油轮，另有一艘油轮在阿曼以东约4海里处被击中。自9月30日以来，该机构已报告6起船舶遇袭事件。美国战争研究所称，袭击很可能是伊朗革命卫队海军所为，目的是扰乱国际航运、迫使各国承认伊朗对海峡的控制。[日期核验: 战争研究所 10月3日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-3-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d215",
+      "date_label": "10月1日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞暂时切断塔伊兹-亚丁公路，伊朗代表团访问黎巴嫩",
+          "content": "10月1日，胡塞武装在塔伊兹省发动进攻，暂时切断了也门政府军连接塔伊兹与亚丁的主要公路，试图包围塔伊兹的政府军。也门政府军称随后恢复了对公路的控制。同日，一个由伊朗最高领袖穆杰塔巴·哈梅内伊亲信组成的高级代表团访问黎巴嫩南部，其中包括革命卫队官员，显示伊朗在黎巴嫩前线保持影响力。伊朗官员还威胁，如果美国恢复军事行动，将打击中东以外的美国目标。[日期核验: 战争研究所 10月1日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-1-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d214",
+      "date_label": "9月30日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "美国完成从伊拉克撤军，结束十二年军事任务",
+          "content": "9月30日，美国中央司令部宣布，随着驻埃尔比勒空军基地的美军人员和装备撤离，美国主导的\"坚定决心行动\"在伊拉克结束，驻伊美军全部撤出。伊拉克总理扎伊迪主持交接仪式，称这是伊拉克\"主权新阶段\"的开始。伊朗及其支持的伊拉克民兵庆祝撤军，卡塔布真主党称\"抵抗运动赢了这一轮\"，并拒绝解除武装。伊拉克政府将民兵解除武装的最后期限从9月30日推迟至2027年6月30日。库尔德方面担忧美军撤离后失去防空保护。[日期核验: 美国中央司令部/美联社 9月30日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4614532/us-forces-end-operation-inherent-resolve-mission-in-iraq/",
+              "name": "美国中央司令部",
+              "priority": 1
+            },
+            {
+              "url": "https://apnews.com/article/iraq-us-withdrawal-militias-disarmament-kurds-a097a39f3d1a3515adc2ba3298a6816f",
+              "name": "美联社",
+              "priority": 1
+            }
+          ],
+          "star": true
+        }
+      ]
+    },
+    {
+      "date_id": "d213",
+      "date_label": "9月29日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "伊拉克民兵威胁推翻政府，也门双方下令总动员",
+          "content": "9月29日，伊拉克什叶派民兵卡塔布真主党安全负责人阿萨夫发表声明，威胁如果伊拉克政府对抗伊朗及伊拉克民兵的利益，将\"以一切手段\"推翻政府；他还威胁关闭参与对伊朗航班封锁国家的港口，并击落伊拉克领空内的敌对飞机。此前伊拉克政府决定对伊朗飞机关闭机场，美国随后给予伊拉克航空30天制裁豁免，允许其运送往返伊朗与纳杰夫的什叶派朝觐者。同日，也门胡塞武装与政府军均下令总动员，向多条战线增兵。[日期核验: 战争研究所 9月29日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-september-29-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d212",
+      "date_label": "9月28日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "沙特与也门政府军打击胡塞导弹无人机专家",
+          "content": "9月28日，据美国战争研究所报告，沙特与也门政府军正在锁定胡塞武装及伊朗革命卫队的导弹、无人机专家和军事指挥官，以削弱胡塞袭击沙特石油设施、军事基地和船舶的能力。同期，沙特与也门政府军还打击胡塞在塔伊兹省的后勤与补给中心，以削弱其在多条战线作战的能力。也门政府军继续在俯瞰曼德海峡和红海沿岸平原的高地与胡塞武装交战。[日期核验: 战争研究所 9月28日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-september-28-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d211",
+      "date_label": "9月27日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "特朗普称本周将继续谈判，伊朗称在等正式回应",
+          "content": "9月27日，特朗普在拒绝伊朗方案一天后表示，预计本周美伊将举行更多谈判，称伊朗\"想达成协议，但不是我想达成的协议\"，并称对再次打击伊朗\"一直在考虑\"。伊朗外长阿拉格齐称，仍在等待调解人转达美方的正式回应，只有谈判才能结束冲突，伊朗\"已为战争重启做好充分准备\"。伊朗总统佩泽希齐扬在接受美国媒体采访时称，伊朗愿讨论核计划限制并接受核查，但美国须先证明不寻求推翻伊朗政权。[日期核验: BBC/路透社 9月27日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.bbc.com/news/articles/cmvgyyw2jeego",
+              "name": "BBC",
+              "priority": 1
+            },
+            {
+              "url": "https://www.reuters.com/world/irans-army-voices-readiness-potential-renewed-us-attack-2026-09-27/",
+              "name": "路透社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗军方称已为美国再次袭击做好准备",
+          "content": "9月27日，伊朗军队发言人阿克拉米尼亚称，伊朗武装力量已为美国任何新的袭击做好充分准备，并警告美国若再次动武将遭受更大损失。伊朗陆军总司令哈塔米称，战争正处于\"关键和决定性阶段\"，如果伊朗不能贸易、不能生存，\"没有人能够贸易或生存\"，并称霍尔木兹海峡是伊朗\"尊严与荣誉的海峡\"。同日，霍尔木兹海峡威胁等级仍被联合海事信息中心评为\"严重\"。[日期核验: 路透社 9月27日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/world/irans-army-voices-readiness-potential-renewed-us-attack-2026-09-27/",
+              "name": "路透社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "date_id": "d210",
       "date_label": "9月26日",
