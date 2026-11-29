@@ -1,9 +1,210 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 18:47:53",
-  "total_days": 203,
-  "total_events": 605,
+  "extracted_at": "2026-11-29 18:53:08",
+  "total_days": 210,
+  "total_events": 613,
   "events": [
+    {
+      "date_id": "d210",
+      "date_label": "9月26日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "特朗普拒绝伊朗重开海峡方案，称其为\"特朗普海峡\"",
+          "content": "9月26日，特朗普在白宫外对记者称，他拒绝伊朗提出的重开霍尔木兹海峡并结束战斗的方案，\"我拒绝他们的协议\"，并称伊朗是因为\"输得太惨\"才想谈。他还在社交媒体发布一张把海峡标为\"特朗普海峡\"的图片。伊朗总统佩泽希齐扬同日对半岛电视台称，伊朗\"不再信任\"与美国的谈判，但调解人卡塔尔和巴基斯坦仍在转递信息。沙特称当天拦截一枚胡塞射向哈米什穆谢特的弹道导弹，海湾合作委员会谴责胡塞袭击\"严重升级\"。[日期核验: 路透社/美联社/半岛电视台 9月26日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/world/middle-east/iran-awaits-us-move-after-wsj-report-says-trump-rejects-peace-plan-2026-09-26/",
+              "name": "路透社",
+              "priority": 1
+            },
+            {
+              "url": "https://apnews.com/article/mideast-roundup-iran-saudi-israel-yemen-c529a0a729600230559354b80c005bad",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/9/26/pezeshkian-says-iran-no-longer-trusts-talks-with-washington",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d209",
+      "date_label": "9月25日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "伊朗提出七天方案：重开海峡换解除封锁与制裁",
+          "content": "9月25日，伊朗外长阿拉格齐在纽约对记者称，伊朗提出一项七天方案：美方在头四到五天解除对伊朗港口的海军封锁、豁免伊朗石油制裁、释放约120亿美元冻结资产，并实现包括黎巴嫩和也门在内的地区停火；第六天伊朗重开霍尔木兹海峡，第七天启动核问题最终谈判。伊朗称该方案已通过卡塔尔和巴基斯坦转交美方。白宫称美方官员正与调解人进行\"积极和建设性\"的对话。[日期核验: 美联社/半岛电视台 9月25-26日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-trump-deal-proposal-midterms-explainer-4f949bd0fd2777fa6960b56d8bf3169b",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/9/26/pezeshkian-says-iran-no-longer-trusts-talks-with-washington",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "沙特大穆夫提呼吁击败胡塞，胡塞继续攻击塔伊兹-亚丁公路",
+          "content": "9月25日，沙特大穆夫提费赞发表声明，呼吁也门政府军和驻守在沙也边境的沙特士兵保卫沙特领土、击败胡塞武装。分析人士称，这一表态可能意在暗示沙特将发动地面进攻，迫使胡塞停止对沙特的导弹和无人机袭击。同日，胡塞武装继续攻击连接塔伊兹与亚丁的主要公路，也门政府军称仍控制该公路。[日期核验: 战争研究所 9月25日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-september-25-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d208",
+      "date_label": "9月24日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "特朗普与习近平会晤，双方称伊朗绝不能拥核",
+          "content": "9月24日，特朗普与习近平在白宫举行约三小时会晤。据中国央视报道，习近平表示支持美伊回到今夏短暂的临时协议，通过对话解决分歧。白宫会后发布的情况说明称，两国领导人一致认为伊朗绝不能拥有核武器，任何国家或机构都不得对国际水道收费。美方还称，特朗普向习近平表示，中国对伊朗的任何支持都\"完全不可接受\"，并获得中方不会支持伊朗的保证。[日期核验: 美联社/美国国家公共电台 9月24-25日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/trump-xi-china-state-visit-e21305f04e21bae2c083282a8bfc8321",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.npr.org/2026/09/24/g-s1-144806/trump-xi-summit",
+              "name": "美国国家公共电台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d207",
+      "date_label": "9月23日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "佩泽希齐扬联大演讲：举哈梅内伊照片，称伊朗不会低头",
+          "content": "9月23日，伊朗总统佩泽希齐扬在联合国大会发表演讲，开场即回击特朗普前一天的指责，举起已故最高领袖哈梅内伊的照片，称其\"在没有法律依据的情况下被暗杀\"，并展示据称死于美以空袭的儿童照片和墓地照片。他说伊朗\"没有低头\"，但强调伊朗不寻求核武器，只要求和平利用核技术的权利，并在演讲结尾表示德黑兰仍对外交开放。美国国务卿鲁比奥称，伊朗没有资格在人权问题上说教。[日期核验: 联合国新闻/美联社 9月23日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://news.un.org/en/story/2026/09/1168412",
+              "name": "联合国新闻",
+              "priority": 1
+            },
+            {
+              "url": "https://apnews.com/article/iran-pezeshkian-united-nations-general-assembly-trump-war-210d432587bb8dc2d7303ca4c8ea67b6",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d206",
+      "date_label": "9月22日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "美伊在联大期间举行数月来首次间接谈判",
+          "content": "9月22日，美国与伊朗在纽约联合国大会期间举行数月来首次间接谈判，由卡塔尔和巴基斯坦调解，持续约三小时。美方称会谈\"良好\"，对继续谈持开放态度。同日，特朗普在联大演讲中称伊朗是\"头号恐怖主义赞助者\"，并威胁将\"彻底摧毁\"伊朗。伊朗方面称，谈判重点是结束战争、解除封锁和制裁。[日期核验: 美联社/美国国家公共电台 9月22-23日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-trump-deal-proposal-midterms-explainer-4f949bd0fd2777fa6960b56d8bf3169b",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.npr.org/2026/09/23/nx-s1-5978863/iran-president-united-nations-general-assembly",
+              "name": "美国国家公共电台",
+              "priority": 1
+            }
+          ],
+          "star": true
+        }
+      ]
+    },
+    {
+      "date_id": "d205",
+      "date_label": "9月21日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞最高领导人要求沙特交出也门油气收益，胡塞袭击沙特空军基地",
+          "content": "9月21日，胡塞武装最高领导人阿卜杜勒马利克·胡塞发表讲话，要求沙特停止\"剥夺\"也门石油、天然气等资源，称胡塞当局才代表也门。同日，胡塞武装称袭击了沙特塔伊夫的国王法赫德空军基地，损坏一架意大利\"台风\"战斗机；沙特方面未立即确认。胡塞还拒绝了沙特此前提出的停火方案，该方案未明确保证胡塞获得燃料收入和服务员工资。[日期核验: 战争研究所 9月22日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-september-22-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d204",
+      "date_label": "9月20日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "特朗普决定\"暂时\"不打击也门胡塞武装",
+          "content": "9月20日，据美国战争研究所援引报道，特朗普决定\"暂时\"不对也门胡塞武装目标发动打击。此前胡塞武装连续袭击沙特石油设施和机场，沙特要求美国加大军事支持。同日，两名胡塞军事消息人士对法新社称，伊朗革命卫队人员近日进入胡塞武装新夺取的红海沿岸地区，监督在莫卡港周边山区修建隧道，以巩固对曼德海峡的控制。[日期核验: 战争研究所 9月21日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-september-21-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "date_id": "d203",
       "date_label": "9月19日",
