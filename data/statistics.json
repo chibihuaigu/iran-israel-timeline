@@ -1,10 +1,10 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-08-16 16:19",
+  "lastUpdated": "2026-11-29 18:32",
   "description": "统计数据来源追踪文件，记录每个统计字段的数据来源和可信度",
   "fields": {
     "warDays": {
-      "value": 170,
+      "value": 176,
       "calculated_from": "events.json中max(date_id) + 1",
       "confidence": "high",
       "note": "完全自动化计算",
@@ -12,10 +12,10 @@
         {
           "type": "自动计算",
           "formula": "max(date_id) + 1",
-          "date": "2026-08-16"
+          "date": "2026-11-29"
         }
       ],
-      "lastUpdated": "2026-08-16"
+      "lastUpdated": "2026-11-29"
     },
     "iranDeaths": {
       "value": "3,684+",
