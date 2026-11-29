@@ -1,9 +1,227 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 19:05:05",
-  "total_days": 252,
-  "total_events": 678,
+  "extracted_at": "2026-11-29 19:06:45",
+  "total_days": 259,
+  "total_events": 688,
   "events": [
+    {
+      "date_id": "d259",
+      "date_label": "11月14日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞向拉赫季和亚丁发射弹道导弹",
+          "content": "11月14日，胡塞武装向拉赫季省和亚丁省的也门政府军集结地和武器库发射弹道导弹，试图破坏其后勤。也门政府军仍继续在拉赫季省东南部夺回领土并推进。沙特战机继续为政府军反攻提供近距离空中支援。伊朗海军则继续声称商船在霍尔木兹海峡南部美国支持的航线上触雷，分析人士称这是为了削弱船东对美国护航的信心。[日期核验: 战争研究所 11月14日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-14-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d258",
+      "date_label": "11月13日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "也门政府军阻止胡塞拉赫季进攻",
+          "content": "11月13日，也门政府军在多派系加强协调和沙特空中支援下，阻止了胡塞在拉赫季省东南部的进攻，并夺回部分领土。沙特战机打击了胡塞前线部队以及支撑其行动的后勤，包括塔伊兹南部阿尔图尔巴的集结地。分析人士称，胡塞对南部也门的威胁促使部分南方过渡委员会派系与政府军加强合作。[日期核验: 战争研究所 11月13日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-13-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d257",
+      "date_label": "11月12日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞在拉赫季发动合成兵种进攻",
+          "content": "11月12日，胡塞武装在拉赫季省东南部发动合成兵种进攻，试图切断连接莫卡与亚丁的地面交通线，孤立红海沿岸的也门政府军。分析人士称，胡塞还试图夺取俯瞰该公路的贾巴尔哈拉兹高地，以火力控制公路，为夺取红海沿岸平原和威胁亚丁创造条件。[日期核验: 战争研究所 11月12日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-12-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d256",
+      "date_label": "11月11日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "政治",
+          "tag": "political-tag",
+          "title": "美国众议院否决弹劾赫格塞思，特朗普称要\"完全胜利\"",
+          "content": "11月11日，美国众议院否决了共和党议员马西提出的弹劾国防部长赫格塞思的决议，该决议主要针对其对伊战争的处理。特朗普在退伍军人节讲话中称，美国\"已经赢得\"对伊战争，但希望取得\"完全胜利\"而非\"93%的胜利\"，并称战争\"很快就会结束\"。众议院表决前，特朗普公开表示支持赫格塞思。[日期核验: 美联社/以色列时报 11月11日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-news-israel-gaza-iran-november-11-2026-50075bc97e07d41fa3b66fc28858c06b",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.timesofisrael.com/liveblog-november-11-2026/",
+              "name": "以色列时报",
+              "priority": 2
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "伊朗否认与美谈判，称海峡在七条件满足前不重开",
+          "content": "11月11日，伊朗最高国家安全委员会秘书雷扎伊对黎巴嫩电视台称，有关伊朗与美国继续谈判或在卡塔尔会晤的说法\"纯属谎言\"，伊朗仍在等待美方对其七项条件的\"明确答复\"。他称，在条件满足前海峡不会重开，伊朗不会允许\"哪怕一个浓缩铀颗粒\"离境，任何新的美国攻击都将招致对远处美军基地的打击。伊朗革命卫队称，三艘油轮在\"未经授权航线\"触雷起火。[日期核验: 半岛电视台/路透社 11月11日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/11/iran-denies-talks-with-us-says-hormuz-will-stay-shut-until-demands-are-met",
+              "name": "半岛电视台",
+              "priority": 1
+            },
+            {
+              "url": "https://www.reuters.com/3fec1b0a85a0/business/energy/tankers-continue-burn-middle-east-despite-hopes-de-escalation-2026-11-10/",
+              "name": "路透社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d255",
+      "date_label": "11月10日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "情报",
+          "tag": "major-tag",
+          "title": "伊朗与俄罗斯合作绕开陆路封锁",
+          "content": "11月10日，据美国战争研究所报告，伊朗与俄罗斯正合作，对抗美国阻断经里海和陆路向伊朗运送武器的努力。伊朗此前曾利用与俄罗斯的里海贸易路线进口武器，乌克兰7月袭击了一批发运货物。同日，伊朗继续利用信息效果放大每一次海上袭击的政治和经济影响，即使实际损害有限。伊朗支持的伊拉克民兵则以美伊可能重启冲突为借口，继续拒绝解除武装。[日期核验: 战争研究所 11月10日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-10-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d254",
+      "date_label": "11月9日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "政治",
+          "tag": "major-tag",
+          "title": "特朗普称对伊战争\"军事上基本结束\"",
+          "content": "11月9日，特朗普在白宫会见卡塔尔首相后称，对伊朗的战争\"军事上基本结束\"，美国将\"维持现状\"，继续海军封锁和经济施压，新一轮打击\"似乎没有必要\"、\"极不可能\"。他称卡塔尔、沙特、阿联酋、巴林、科威特等盟友\"更希望维持现状\"，但美军仍\"锁定目标、随时待命\"。国务卿鲁比奥称，经济施压已足够，\"目前没有必要进行大规模作战\"。伊朗方面称，美方言论是\"幻想\"，要求美国接受伊朗条件。[日期核验: 美联社/半岛电视台 11月9日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-us-war-trump-qatar-c38770b168faf5e094e96c1e1e212cff",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/9/iran-stands-by-demands-to-end-the-war-as-us-ramps-up-military-pressure",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ],
+          "star": true
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "美军连夜空袭格什姆岛，伊朗称10天内11艘油轮遇袭",
+          "content": "11月9日，伊朗称美军连夜空袭格什姆岛，但未损坏居民区、商业区或关键基础设施。美国未直接承认，但国务卿鲁比奥称类似打击是\"防御性\"的。伊朗国家电视台称，过去10天有11艘油轮遇袭，其中4艘无法继续航行。革命卫队称，导航系统在南部海域被干扰，阻止油轮参与美国协调的石油穿梭运输。[日期核验: 半岛电视台 11月9日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/9/iran-stands-by-demands-to-end-the-war-as-us-ramps-up-military-pressure",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d253",
+      "date_label": "11月8日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "伊朗警告让美国\"下地狱\"，特朗普称达成协议则不必打击",
+          "content": "11月8日，伊朗外长阿拉格齐称，若美国恢复攻击，伊朗将让\"地狱降临\"；\"两天方案仍然有效：满足包括全战线停战在内的条件，你们会看到结果；或者选择战争，看看我们警觉且久经战阵的战士如何让地狱降临\"。特朗普同日称，若伊朗在核计划和重开海峡上达成\"非常强有力的协议\"，恢复打击\"极不可能\"，并称三艘航母\"已锁定目标\"、伊朗38座桥梁\"一小时可摧毁\"。伊朗称一艘油轮在海峡以东触雷起火。[日期核验: 半岛电视台 11月8日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/8/iran-threatens-to-rain-down-hell-if-us-escalates-war",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞袭击利雅得机场与阿美设施",
+          "content": "11月8日，胡塞武装称用无人机和导弹袭击了利雅得国王哈立德国际机场、利雅得阿美储油罐以及东部省阿布盖格的一处阿美设施。沙特联合部队称在利雅得省和东部省拦截至少4枚导弹。利雅得金融区一栋阿美办公楼被碎片击中，窗户多层破碎，无人伤亡。分析人士称，胡塞袭击金融区民用建筑，意在加大对沙特的政治压力。[日期核验: 战争研究所 11月8日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-november-8-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "date_id": "d252",
       "date_label": "11月7日",
