@@ -1,9 +1,446 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-08-16 16:19:14",
-  "total_days": 168,
-  "total_events": 537,
+  "extracted_at": "2026-11-29 18:32:24",
+  "total_days": 175,
+  "total_events": 557,
   "events": [
+    {
+      "date_id": "d175",
+      "date_label": "8月22日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "diplomatic-tag",
+          "title": "伊朗称美国新制裁是\"对所有国家的宣战\"",
+          "content": "8月22日，伊朗外交部发言人巴加埃称，美国即将宣布的新制裁\"超越了非法经济战\"，是\"对所有国家的宣战\"，并称二级制裁在国际法上毫无依据，是对联合国每个独立成员国域外主权的侵犯。此前特朗普称将让与伊朗做生意的国家承受\"巨大经济后果\"，财政部长贝森特称制裁细节于8月24日公布。[日期核验: 半岛电视台/迈赫尔通讯社 8月22日]",
+          "major": false,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/8/22/iran-war-live-trump-says-tehran-not-ready-to-make-right-deal-to-end-war",
+              "name": "半岛电视台",
+              "priority": 1
+            },
+            {
+              "url": "https://en.mehrnews.com/news/247139/Tehran-strongly-slams-US-economic-warfare-against-Iran",
+              "name": "迈赫尔通讯社",
+              "priority": 2
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "sanction-tag",
+          "title": "伊朗允许部分伊拉克油轮通过霍尔木兹海峡",
+          "content": "8月22日，伊朗国家通讯社报道，应巴格达多次请求，伊朗已允许若干伊拉克油轮通过霍尔木兹海峡。伊拉克总统阿米迪当日在巴格达对话会议上称，伊朗近日为部分载有伊拉克石油的船只通行提供了便利，并称伊拉克领土不会被用于对任何国家发动袭击，从伊拉克境内发动的袭击没有正当理由。分析人士称，海峡整体仍处于悬而未决状态，伊朗与阿曼的谈判尚未达成协议。[日期核验: 半岛电视台 8月22日]",
+          "major": false,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/8/22/iran-grants-permission-for-some-iraqi-oil-tankers-to-pass-through-hormuz",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "sanction-tag",
+          "title": "霍尔木兹石油运输近乎停摆，伊朗威胁打击未获许可油轮",
+          "content": "8月22日，耶路撒冷邮报报道，霍尔木兹海峡石油运输几近停滞，德黑兰威胁将打击任何未经其许可通过该水道的油轮。伊朗方面否认石油仍在正常通过的报道，称相关说法是媒体与宣传战的一部分。海峡通行安排仍取决于美伊谈判以及伊朗同阿曼的航路磋商。[日期核验: 耶路撒冷邮报 8月22日]",
+          "major": false,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.jpost.com/middle-east/iran-news/article-906254",
+              "name": "耶路撒冷邮报",
+              "priority": 2
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/8/22/iran-grants-permission-for-some-iraqi-oil-tankers-to-pass-through-hormuz",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d174",
+      "date_label": "8月21日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "佩泽希齐扬称应以强势地位结束战争",
+          "content": "8月21日，伊朗总统佩泽希齐扬在会见医生时称，\"最好趁我们处于权力与尊严的地位时结束战争\"，并称全世界都承认伊朗的胜利。他辩称6月与美方签署的备忘录不含投降条款，\"所有承诺都针对对方\"。此前数周，伊朗最高领袖穆杰塔巴·哈梅内伊称，尽管有\"不同看法\"，他仍批准了结束战争的协议。伊朗议长加利巴夫同日称，伊朗必须规划如何克服\"不公正制裁\"。[日期核验: 法新社/法国24 8月21日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.france24.com/en/live-news/20260821-iran-president-says-time-to-end-war-while-in-position-of-strength",
+              "name": "法国24",
+              "priority": 1
+            },
+            {
+              "url": "https://www.reuters.com/world/middle-east/iran-says-tehran-must-overcome-unjust-sanctions-us-ramps-up-economic-pressure-2026-08-21/",
+              "name": "路透社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "military-tag",
+          "title": "伊朗武装部队总参谋长警告将对威胁作出\"毁灭性\"回应",
+          "content": "8月21日，伊朗武装部队总参谋长阿卜杜拉希称，伊朗将对敌人的威胁作出\"粉碎性、惩罚性和毁灭性的回应\"。革命卫队发言人同日称，若战争重启，伊朗将使用\"更具破坏性\"的武器，并称伊朗导弹弹头远比以往战争中的更具破坏力。此前一天，特朗普及财政部长贝森特威胁对与伊朗做生意的国家实施二级制裁。[日期核验: 耶路撒冷邮报/海湾时报 8月21日]",
+          "major": false,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.jpost.com/middle-east/iran-news/2026-08-21/live-updates-906178",
+              "name": "耶路撒冷邮报",
+              "priority": 2
+            },
+            {
+              "url": "https://www.khaleejtimes.com/world/mena/us-iran-israel-lebanon-war-august-21-2026-live-updates",
+              "name": "海湾时报",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "国际",
+          "tag": "diplomatic-tag",
+          "title": "中国称制裁施压无助于解决伊朗问题",
+          "content": "8月21日，中国外交部发言人林剑在例行记者会上表示，制裁和施压无助于解决问题，呼吁有关各方采取负责任措施，通过政治和外交手段解决伊朗问题。此前美国财政部长贝森特呼吁中国等国家配合美国对伊制裁，并称细节将于8月24日公布。中国是伊朗石油的主要买家之一，美方二级制裁威胁料将影响中伊能源贸易。[日期核验: 法国24 8月21日]",
+          "major": false,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.france24.com/en/middle-east/20260821-middle-east-live-hormuz-shipping-traffic-falls-as-iran-us-talks-stall",
+              "name": "法国24",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "sanction-tag",
+          "title": "布伦特原油突破每桶93美元，连续第二周上涨",
+          "content": "8月21日，布伦特原油期货报每桶93.82美元，本周累计上涨逾7%，为连续第二周上涨，创7月24日以来新高；美国西得克萨斯中质原油报86.78美元。市场担忧美伊战争持续扰乱中东供应。船舶追踪数据显示，8月20日霍尔木兹海峡商品船通行量为7艘，仅为前一日的一半，其中4艘进入、3艘驶出，无超大型原油船或液化天然气船。[日期核验: 路透社/法国24 8月21日]",
+          "major": false,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.france24.com/en/middle-east/20260821-middle-east-live-hormuz-shipping-traffic-falls-as-iran-us-talks-stall",
+              "name": "法国24",
+              "priority": 1
+            },
+            {
+              "url": "https://www.khaleejtimes.com/world/mena/us-iran-israel-lebanon-war-august-21-2026-live-updates",
+              "name": "海湾时报",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d173",
+      "date_label": "8月20日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "美国制裁真主党资金网络并重新认定其为伊朗代理人",
+          "content": "8月20日，美国财政部宣布制裁一个为黎巴嫩真主党输送现金的网络，涉及土耳其商人耶尔马兹等10人，指其利用民航客机携带现金，在黎巴嫩、土耳其、阿联酋和伊朗之间转移\"数亿美元\"。财政部同时把真主党重新认定为\"代表伊朗伊斯兰革命卫队圣城旅的伊朗代理人\"，而非独立组织。真主党8月21日回应称，制裁与定性\"不会阻止我们坚持抵抗道路\"。[日期核验: 美联社 8月20日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-us-hormuz-gulf-war-bbc5df71e56f000515edef0817468c9d",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.cnn.com/2026/08/20/world/live-news/iran-war-trump",
+              "name": "CNN",
+              "priority": 2
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞武装称袭击沙特纳季兰机场与阿美设施，也门战事全面升温",
+          "content": "8月20日，胡塞武装军事发言人萨雷称，该武装用无人机袭击了沙特纳季兰机场的一处目标和纳季兰省一处阿美设施，沙特方面未立即确认。同日，也门国际承认政府称过去24小时对胡塞阵地发动81次袭击。伊朗革命卫队警告沙特\"无法遏制\"胡塞武装。自7月胡塞宣布对沙特海上封锁以来，红海与也门战线持续升级。[日期核验: 路透社/半岛电视台 8月20日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-najran-airport-aramco-facilities-saudi-arabia-2026-08-20",
+              "name": "路透社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/8/20/houthis-and-government-trade-attacks-as-yemen-slides-back-to-full-scale-war",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "major-tag",
+          "title": "伊朗央行行长承认伊朗石油出口已归零",
+          "content": "8月20日，据美国战争研究所报告引述伊朗央行行长赫马提8月19日的表态，伊朗目前没有出口任何石油，并承认面临外汇储备短缺、青年失业上升和重建成本压力。伊朗能源优化与战略管理组织官员称，国内汽油供应已成\"关键问题\"。伊朗正寻求替代贸易与金融安排，包括与伊拉克解决银行障碍、向塔吉克斯坦出口石油。[日期核验: 战争研究所 8月20日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-august-20-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d172",
+      "date_label": "8月19日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "major-tag",
+          "title": "美国宣布对伊朗\"经济D日\"，威胁对第三国实施二级制裁",
+          "content": "8月19日，特朗普宣布对伊朗发动\"经济D日\"，称将实施\"前所未有的经济战争与孤立\"，任何向伊朗提供\"生命线\"的国家都将承受\"巨大经济后果\"。财政部长贝森特称，这将是\"世界历史上最大规模的协调经济孤立\"，并威胁对与伊朗做生意的国家和企业实施二级制裁，\"现在是盟友和世界作选择的时候\"。措施细节定于8月24日公布。伊朗外长阿拉格齐称这是\"经济恐怖主义\"，目的是转移美国国内矛盾。[日期核验: 美联社/CNN 8月19日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-war-trump-sanctions-economic-fury-oil-d28206ea288a3d4a9b82260ab44ce460",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.cnn.com/2026/08/19/world/live-news/iran-war-trump",
+              "name": "CNN",
+              "priority": 2
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "major-tag",
+          "title": "阿联酋暂停与伊朗全部贸易和金融往来",
+          "content": "8月19日，阿联酋外交部宣布，因遭到来自伊朗方向的导弹袭击，即日起暂停与伊朗的所有贸易和金融交易，\"直至另行通知\"。阿联酋国防部称，8月18日晚两枚弹道导弹射向该国，均落入波斯湾，评估认为导弹瞄准海上交通；伊朗否认发射。阿联酋是伊朗主要贸易伙伴，战前提供伊朗逾30%的进口，2024年双边贸易额约210亿美元。伊朗武装部队总参谋长阿卜杜拉希警告海湾南岸国家，任何协助美军的行为都等同于参战。[日期核验: 美联社 8月19日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-united-arab-emirates-trade-august-19-2026-47c95fe382c49289ab0419310b6d8057",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.cnn.com/2026/08/19/world/live-news/iran-war-trump",
+              "name": "CNN",
+              "priority": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d171",
+      "date_label": "8月18日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "特朗普称美伊无谈判且海峡\"开放\"，伊朗坚称仍关闭",
+          "content": "8月18日，特朗普在社交媒体称，美国与伊朗\"没有正在进行或安排的谈判\"，对伊朗港口的海军封锁\"完全有效\"，霍尔木兹海峡\"开放并运行\"，所有水雷已被清除，并发布一张把海峡标为美国领土的地图。伊朗议长加利巴夫称，在美国解除港口封锁、取消制裁、释放冻结资产并停止军事威胁之前，海峡不会重开。伊朗副外长加里巴巴迪称，特朗普关于海峡的\"妄想\"将被纠正。受局势影响，国际油价升至7月以来最高，全球借贷成本处于数十年高位。[日期核验: 路透社/美联社 8月18日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/world/middle-east/hormuz-strait-remain-shut-until-us-meets-interim-deal-conditions-iran-says-2026-08-18/",
+              "name": "路透社",
+              "priority": 1
+            },
+            {
+              "url": "https://apnews.com/article/iran-us-israel-lebanon-gaza-hormuz-august-18-2026-9c48af23b713709e8e170191fbc78c2a",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.cnn.com/2026/08/18/world/live-news/iran-war-trump",
+              "name": "CNN",
+              "priority": 2
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "military-tag",
+          "title": "胡塞武装称无人机袭击沙特阿美炼油设施",
+          "content": "8月18日，也门胡塞武装称其无人机袭击了沙特阿拉伯国家石油公司运营的一处炼油设施，称这是对沙特支持也门政府军的回应。沙特方面未立即报告损失或作出回应。自7月胡塞武装宣布对沙特实施海上封锁以来，该武装已多次袭击沙特境内机场、港口与能源设施，也门战线持续升温。[日期核验: 美联社 8月18日]",
+          "major": false,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-us-israel-lebanon-gaza-hormuz-august-18-2026-9c48af23b713709e8e170191fbc78c2a",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "下午",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "霍尔木兹海峡一船只机舱被击中，1名船员伤亡",
+          "content": "8月18日，英国海事贸易行动办公室称，一枚不明弹药在阿曼附近击中一艘船只的机舱，造成1名船员伤亡，未公布其伤势或死亡情况。阿曼海岸警卫队协助其余船员，当局正在调查，未报告环境损害。同日，阿联酋国防部称探测到两枚从伊朗方向射向该国的弹道导弹，两枚均落入海中；伊朗外交部发言人巴加埃否认向阿联酋发射导弹，称有关说法\"毫无根据\"。[日期核验: 美联社/CNN 8月18日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-us-israel-lebanon-gaza-hormuz-august-18-2026-9c48af23b713709e8e170191fbc78c2a",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.cnn.com/2026/08/18/world/live-news/iran-war-trump",
+              "name": "CNN",
+              "priority": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d170",
+      "date_label": "8月17日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "美伊60天谈判期限到期，双方均未让步",
+          "content": "8月17日，美伊6月备忘录设定的60天谈判期限到期，双方未宣布延长。特朗普在白宫对记者称，伊朗不会作出他认为必要的协议，\"他们应该投降\"，并称对伊开战的首要目标是阻止伊朗获得核武器。一名伊朗高级官员同日对路透社称，若美国未能在数周内履行临时协议，德黑兰将升级霍尔木兹海峡及更大范围的紧张局势，并发动\"及时而精准\"的军事打击，以打破美国的海上封锁。联合国秘书长古特雷斯呼吁双方恢复谈判，称军事手段无法解决问题。[日期核验: 美联社/路透社 8月17日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-us-war-diplomacy-deal-deadline-nuclear-258e9c556fc861c05ccf6ed2b38515d6",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.reuters.com/world/middle-east/iran-says-it-will-escalate-if-us-does-not-honour-deal-within-weeks-2026-08-17/",
+              "name": "路透社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "特朗普威胁轰炸阿曼，施压其放弃与伊朗的霍尔木兹安排",
+          "content": "8月17日，特朗普在接受福克斯新闻采访时称，如果阿曼在霍尔木兹海峡问题上\"挡路\"，美国将轰炸阿曼。此前一天，伊朗外长阿拉格齐称伊朗与阿曼已就海峡临时通行航路达成谅解，正在敲定联合声明。美方官员透露，特朗普政府已告知阿曼，反对伊朗与阿曼联合管理海峡出口航道、以及向船舶收取自愿费用的安排。伊朗外交部发言人巴加埃回应称，霍尔木兹海峡\"不能靠推文、航母、命令或竞选演讲夺取\"。[日期核验: 美联社/路透社 8月17日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-us-israel-lebanon-gaza-hormuz-august-17-2026-53ae10812e472a4e5bb228b9f318a5fc",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.reuters.com/world/middle-east/trump-says-iran-should-surrender-threatens-bomb-oman-2026-08-17/",
+              "name": "路透社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "military-tag",
+          "title": "胡塞武装称在红海袭击一艘船只和四艘军用艇",
+          "content": "8月17日，也门胡塞武装军事发言人萨雷称，该武装向红海也门莫卡港附近的一艘船只和四艘军用艇发射多枚弹道导弹，导致船只倾覆起火。胡塞方面称这些船只属于沙特阿拉伯，但未提供证据；沙特未立即回应，美联社称无法独立核实这一说法。莫卡港位于曼德海峡附近，是红海航运的关键节点。[日期核验: 美联社 8月17日]",
+          "major": false,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-us-israel-lebanon-gaza-hormuz-august-17-2026-53ae10812e472a4e5bb228b9f318a5fc",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "military-tag",
+          "title": "伊拉克库尔德地区官员办公室遭无人机袭击",
+          "content": "8月17日，伊拉克北部库尔德自治区反恐部门称，两架无人机分别袭击了自治区总理马斯鲁尔·巴尔扎尼的办公室和一名高级情报官员的住所，未造成人员伤亡，尚无组织认领。反恐部门称无人机从伊朗边境方向发射。巴尔扎尼在社交平台X上称这是\"危险的升级\"，是对地区安全与稳定的直接威胁；伊朗外长阿拉格齐似乎试图与袭击保持距离。[日期核验: 美联社 8月17日]",
+          "major": false,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/iran-us-israel-lebanon-gaza-hormuz-august-17-2026-53ae10812e472a4e5bb228b9f318a5fc",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d169",
+      "date_label": "8月16日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "经济",
+          "tag": "major-tag",
+          "title": "霍尔木兹海峡周末通行几近停摆，8月16日零艘商船登记通过",
+          "content": "8月16日，据路透社援引船舶追踪公司Kpler数据，受上周油轮遇袭影响，霍尔木兹海峡8月15日仅有5艘商品船通过，8月16日无商船登记的通行记录，而此前一个周末为31艘。数据显示，一艘关闭自动识别系统的空载超大型原油船和一艘取道伊朗航线的印度籍超大型液化气船进入海峡，另有一艘载有伊朗燃料油的小型油轮驶出。阿联酋称上周三艘阿布扎比国家石油公司船舶在通行时遇袭。美伊谈判仍陷僵局，美国称可无限期维持对伊朗港口的海军封锁。[日期核验: 路透社 8月16日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/world/middle-east/shipping-via-hormuz-strait-slows-after-tanker-attacks-data-shows-2026-08-16/",
+              "name": "路透社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.cnn.com/2026/08/16/world/live-news/iran-war-trump",
+              "name": "CNN",
+              "priority": 2
+            }
+          ]
+        }
+      ]
+    },
     {
       "date_id": "d168",
       "date_label": "8月15日",
