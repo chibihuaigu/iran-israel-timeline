@@ -407,7 +407,7 @@ function updateDashboard(dashboardData, eventsData = null) {
     if (currentStatusEl && currentStatusTextEl && dashboardData.currentStatus && dashboardData.currentStatus.phase) {
         const cs = dashboardData.currentStatus;
         currentStatusTextEl.textContent = `${cs.phase} · ${cs.summary || ''}`;
-        currentStatusEl.style.display = 'inline-flex';
+        currentStatusEl.style.display = 'flex';
     }
 
     // 更新 warDaysSub（冲突天数副标题，显示停火信息）
