@@ -1,9 +1,257 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 19:01:05",
-  "total_days": 238,
-  "total_events": 658,
+  "extracted_at": "2026-11-29 19:03:21",
+  "total_days": 245,
+  "total_events": 669,
   "events": [
+    {
+      "date_id": "d245",
+      "date_label": "10月31日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "政治",
+          "tag": "major-tag",
+          "title": "伊朗最高领袖下令对任何袭击立即、无地理限制回应",
+          "content": "10月31日，伊朗最高领袖穆杰塔巴·哈梅内伊会见武装部队总参谋长阿卜杜拉希、陆军司令哈塔米和革命卫队司令瓦希迪，指示对任何美国或以色列的\"军事或恐怖袭击\"作出\"立即、有效、无地理限制\"的回应，以实现\"最大威慑\"。他要求更新目标清单，使\"美国-犹太复国主义敌人\"的所有物质和非物质资产都处于伊朗武装力量射程内。这是开战以来他首次公开会见全部军方高层。[日期核验: 美联社/半岛电视台 10月31日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-news-october-31-2026-15c0556b92c8c23beb9b8854b4c124f4",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/10/31/iran-warns-of-unfettered-retaliation-if-attacked-as-mediators-try-for-peace",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "伊朗称重开海峡方案缩短至两天，四艘油轮触雷起火",
+          "content": "10月31日，伊朗外长阿拉格齐称，经卡塔尔调解，重开霍尔木兹海峡的方案已缩短至两天：美国解除封锁、恢复石油豁免、释放包括卡塔尔持有的60亿美元在内的冻结资产，并承认伊朗与阿曼商定的航路。伊朗代表团已赴多哈磋商。美国国务卿鲁比奥称，特朗普尚未决定是否恢复军事行动。伊朗当天还称四艘油轮在海峡触雷起火，布伦特原油收于每桶117.64美元。[日期核验: 半岛电视台/美联社/CNBC 10月31日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/10/31/iran-warns-of-unfettered-retaliation-if-attacked-as-mediators-try-for-peace",
+              "name": "半岛电视台",
+              "priority": 1
+            },
+            {
+              "url": "https://apnews.com/article/mideast-news-october-31-2026-15c0556b92c8c23beb9b8854b4c124f4",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.cnbc.com/2026/10/31/qatar-iran-us-talks-mediation.html",
+              "name": "CNBC",
+              "priority": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d244",
+      "date_label": "10月30日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗部署水下爆破雷扰乱海峡航运",
+          "content": "10月30日，据美国战争研究所报告，伊朗正在部署包括水下爆破雷在内的多种武器系统，试图扰乱霍尔木兹海峡航运，以迫使美国接受有利于伊朗的外交解决方案。路透社调查详细披露了伊朗在2025年1月至2026年6月间规避制裁、重建军力的采购网络，包括为导弹生产进口材料。分析人士称，伊朗正把海上袭击与谈判筹码结合使用。[日期核验: 战争研究所 10月30日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-30-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d243",
+      "date_label": "10月29日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "政治",
+          "tag": "political-tag",
+          "title": "以色列大选最终结果：两阵营均未过半",
+          "content": "10月29日，以色列大选最终结果公布：内塔尼亚胡领导的利库德集团27席，其阵营共53席；反对派阵营48席；阿拉伯政党合计19席，创历史新高。没有任何阵营获得组阁所需的61席。内塔尼亚胡阵营散布阿拉伯政党\"窃取选举\"的说法，中央选举委员会称没有系统性违规的证据。总统赫尔佐格将在结果认证后决定授权谁组阁。[日期核验: 美联社/路透社 10月29日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/israel-elections-netanyahu-eisenkot-arab-results-9a0620a1314fdc127245ba1a7f0aa762",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.reuters.com/graphics/ISRAEL-ELECTION/RESULTS/akvelybkapr/",
+              "name": "路透社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d242",
+      "date_label": "10月28日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "情报",
+          "tag": "major-tag",
+          "title": "俄罗斯向胡塞提供沙特石油设施卫星图像",
+          "content": "10月28日，据美国战争研究所报告，俄罗斯正向胡塞武装提供沙特石油和军事基础设施的卫星图像，积极支持其扰乱全球能源市场。自2026年7月以来，俄罗斯卫星在胡塞袭击沙特能源和军事目标前后，经常位于相关设施上空。一家瑞士地理空间情报公司向美方提供了相关证据。[日期核验: 战争研究所 10月28日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-28-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "万斯致信伊朗提议全面直接谈判",
+          "content": "10月28日，美国副总统万斯通过卡塔尔调解人致信伊朗最高国家安全委员会秘书雷扎伊，提议进行全面直接谈判。一名美国高级官员和一名伊朗官员对《纽约时报》称，信中提到核承诺、核查以及伊朗高丰度浓缩铀的去向。伊朗方面近期重申强硬立场：美国须在所有战线结束战争、释放冻结资产并解除海军封锁，才会讨论其他问题。[日期核验: 战争研究所 10月29日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-29-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d241",
+      "date_label": "10月27日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "政治",
+          "tag": "political-tag",
+          "title": "以色列举行大选，内塔尼亚胡阵营与反对派势均力敌",
+          "content": "10月27日，以色列举行大选。投票前的民调显示内塔尼亚胡阵营与反对派阵营势均力敌。内塔尼亚胡在选前警告伊朗可能袭击以色列以干扰投票，并重申推翻伊朗政权是其\"首要目标\"。反对派领导人艾森科特称，不相信内塔尼亚胡会在安全问题上负责任地行事。选举结果于10月29日公布。[日期核验: 美联社/路透社 10月27-29日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/israel-elections-netanyahu-eisenkot-arab-results-9a0620a1314fdc127245ba1a7f0aa762",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.reuters.com/graphics/ISRAEL-ELECTION/RESULTS/akvelybkapr/",
+              "name": "路透社",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "情报",
+          "tag": "major-tag",
+          "title": "伊拉克民兵用无人机侦察美国驻巴格达使馆",
+          "content": "10月27日，伊朗支持的伊拉克民兵几乎肯定使用两架无人机侦察美国驻巴格达大使馆，以威胁和阻止美国打击伊朗。分析人士称，使用无人机比民兵此前的威胁更隐蔽，是对伊拉克政治局势变化和伊朗偏好的回应。美国国务院本周已下令减少驻中东多个使馆人员。[日期核验: 战争研究所 10月27日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-27-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d240",
+      "date_label": "10月26日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "麦加协议三国官员在德黑兰讨论美伊新协议",
+          "content": "10月26日，沙特、巴基斯坦和土耳其（\"麦加协议\"签署国）高级官员在德黑兰会见伊朗官员，讨论美伊新协议，配合巴基斯坦和卡塔尔的调解努力。美伊在协议步骤顺序上仍有障碍。海湾外交消息人士对以色列媒体称，沙特在会见伊朗官员时试图与胡塞武装达成停火。分析人士称，三国还希望阻止胡塞继续袭击沙特，并防止伊朗未来打击沙特。[日期核验: 战争研究所 10月26日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-26-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d239",
+      "date_label": "10月25日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "特朗普称\"今天\"不打击伊朗，卡塔尔调解人抵德黑兰",
+          "content": "10月25日，特朗普在被问及是否打击伊朗时称，\"今天不会发动打击\"，但此前一天曾说\"也许明天\"，并称也可能达成\"宏大而美好的协议\"。美国驻土耳其大使巴拉克称，本周末\"绝对可能\"发生打击。卡塔尔调解人当天抵达德黑兰，试图在美以可能恢复打击前促成协议。伊朗外交部发言人巴加埃称，伊朗未关闭外交窗口，正通过中介向美国传递信息。[日期核验: 美联社/半岛电视台 10月25日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-news-october-25-2026-4779a3deeb1a23f59414164532d5c885",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/10/25/iran-war-live-trump-hints-at-possible-sunday-iran-attack-or-deal-reached",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗称击落美军无人机，内塔尼亚胡警告伊朗勿干扰以色列选举",
+          "content": "10月25日，伊朗军队称在南部阿巴斯港上空击落一架美军LUCAS无人机，美方未确认。以色列总理内塔尼亚胡警告，伊朗或其代理人可能在10月27日以色列大选前发动袭击以干扰投票，称以军\"已做好防御和打击准备\"，\"你们将遭受超乎想象的打击\"。以色列第12频道报道称，内塔尼亚胡与总参谋长扎米尔就一项涉伊朗的政治指示发生争执，反对派领导人艾森科特表态支持扎米尔。[日期核验: 美联社 10月25日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-news-october-25-2026-4779a3deeb1a23f59414164532d5c885",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "date_id": "d238",
       "date_label": "10月24日",
