@@ -1,9 +1,242 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 18:58:56",
-  "total_days": 231,
-  "total_events": 647,
+  "extracted_at": "2026-11-29 19:01:05",
+  "total_days": 238,
+  "total_events": 658,
   "events": [
+    {
+      "date_id": "d238",
+      "date_label": "10月24日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞袭击亚丁，沙特拦截多枚导弹",
+          "content": "10月24日，胡塞武装向亚丁发射至少3枚弹道导弹，击中海岸警卫队总部和海军基地附近目标，造成人员伤亡；沙特称拦截射向利雅得、塔伊夫和延布的导弹，一枚导弹碎片落入麦加。沙特还称在东部省击落一架无人机。胡塞称袭击目标包括利雅得和达曼机场、纳季兰机场、哈米什穆谢特空军基地、延布阿美设施和拉比格炼油厂。[日期核验: 美联社/海湾时报 10月24日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-news-october-24-2026-707ad41a79d384ff4715902ce3d60df5",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-lebanon-war-live-updates-october-24-2026",
+              "name": "海湾时报",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗称不允许美国军舰进入波斯湾",
+          "content": "10月24日，伊朗武装部队总参谋长阿卜杜拉希称，美国军舰\"在任何情况下\"都不会被允许进入波斯湾，特朗普\"将把这个梦想带进坟墓\"。此前特朗普在佛罗里达集会上称，美军\"可能再来一次史诗之怒\"，并称也可能达成\"宏大而美好的协议\"。美国媒体报道，\"乔治·华盛顿\"号航母正在阿拉伯海重新装填钻地弹和远程对陆攻击导弹，为可能打击伊朗地下核设施做准备。[日期核验: 半岛电视台 10月24日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/10/24/iran-says-wont-allow-us-warships-to-get-close-as-trump-ponders-new-attacks",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d237",
+      "date_label": "10月23日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "情报",
+          "tag": "major-tag",
+          "title": "美情报总监称伊朗处于策划袭击美国目标的后期阶段",
+          "content": "10月23日，美国国家情报总监克莱顿警告，情报评估显示伊朗正处于策划袭击美国目标的\"后期阶段\"，伊朗\"大幅增加\"了针对美国人员的努力，美国在中东面临的威胁达到开战以来最高水平。美国已开始减少驻中东外交人员。克莱顿还称，伊朗此前曾计划用无人机袭击英国皇家空军费尔福德基地，促使美国撤走12架B-1轰炸机。[日期核验: 战争研究所 10月24日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-24-2026-6add17463a4cf",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞称袭击沙特三座机场与输油管道泵站",
+          "content": "10月23日，胡塞武装称袭击了沙特三座机场、东西输油管道的泵站以及红海主要港口的石油设施；沙特称在利雅得上空拦截一枚弹道导弹、在东部省拦截一架无人机。胡塞还表示将继续打击沙特关键基础设施，以迫使沙特停止在也门的军事行动。[日期核验: 战争研究所 10月24日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-24-2026-6add17463a4cf",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d236",
+      "date_label": "10月22日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "美以制定中期选举后对伊朗重新打击计划",
+          "content": "10月22日，据《纽约时报》报道，美以两国军方已制定在11月3日美国中期选举后对伊朗重新打击的具体计划，行动可能持续约三天，目标包括伊朗能源基础设施、核设施、导弹和无人机能力。美军和以军已加强演习，战机在伊拉克上空演练打击航线；国防部长赫格塞思本周访以时讨论了相关计划。白宫称，美国不会在中期选举前攻击伊朗；特朗普尚未批准任何行动。[日期核验: 纽约时报/美国国家公共电台 10月21-22日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.nytimes.com/2026/10/21/us/politics/us-israel-renewed-iran-strikes.html",
+              "name": "纽约时报",
+              "priority": 1
+            },
+            {
+              "url": "https://www.npr.org/2026/10/22/nx-s1-6011514/us-israel-iran-war",
+              "name": "美国国家公共电台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞夺取塔伊兹-亚丁公路主要路段",
+          "content": "10月22日，胡塞武装称已夺取连接塔伊兹市与亚丁的公路主要路段，并发布武装人员在塔伊兹西南部达哈卜谷地沿途的视频。该公路是也门政府军在塔伊兹方向的主要补给线，胡塞试图以此完成对塔伊兹市的合围。也门政府军称仍在周边高地与胡塞交战。[日期核验: 战争研究所 10月22日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-22-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d235",
+      "date_label": "10月21日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗或使用更精确武器攻击商船，海峡出口回升",
+          "content": "10月21日，据美国战争研究所报告，伊朗在过去两周可能使用了更精确的武器攻击霍尔木兹海峡商船，包括反舰巡航导弹或配备红外末制导的无人机。多次准确命中机舱需要较高精度，说明伊朗的目标打击能力较8月至9月初有所恢复。同期，由于美方护航，海峡石油出口量已从8月中旬的低点回升至接近战前水平，伊朗随后加大袭击以阻止这一趋势。[日期核验: 战争研究所 10月21日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-21-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d234",
+      "date_label": "10月20日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞与也门政府军争夺贾巴尔汉山",
+          "content": "10月20日，胡塞武装与也门政府军在塔伊兹市西部的贾巴尔汉山持续争夺。胡塞称已控制整座山，但一名也门独立记者称双方各占部分阵地，山顶仍无人控制。胡塞还向马里布市发射数枚弹道导弹，试图削弱政府军在马里布省的反攻意愿。[日期核验: 战争研究所 10月20日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-20-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d233",
+      "date_label": "10月19日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞采用新战术绕过沙特防空",
+          "content": "10月19日，据美国战争研究所援引《华尔街日报》报道，胡塞武装正采用新战术绕过沙特防空系统，包括同时向目标发射多种弹药、打击没有防空覆盖的地点。一名听取沙特防空中枢汇报的美国高级官员称，这显示伊朗和\"抵抗轴心\"正在学习和共享战术。胡塞还向塔伊兹增派援兵，试图突破也门政府军对塔伊兹市的包围。[日期核验: 战争研究所 10月19日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-19-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d232",
+      "date_label": "10月18日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞称击落沙特直升机，2名飞行员死亡",
+          "content": "10月18日，胡塞武装公布视频称，其地对空导弹在沙特奈季兰省上空击落一架沙特AH-6I轻型攻击直升机，2名飞行员死亡。沙特联合部队司令部确认直升机坠毁、2名飞行员死亡，但称原因是技术故障。开源情报分析人士称，胡塞可能使用伊朗技术衍生的Saqr-1 358巡飞防空导弹，射程约150公里。这是胡塞近期第二次击落或击中沙特战机。[日期核验: 战争研究所 10月18日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-18-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "伊朗称七条件不变，新防长警告美国将遭巨大破坏",
+          "content": "10月18日，伊朗外长阿拉格齐称，伊朗仍在审议美方对七点方案的意见，但重开海峡的条件不变：若美国履约，海峡将在第六天重开、第七天开始谈判。新任国防部长阿克拉克希在获得议会信任票后称，若美国恢复军事行动，美国及其地区盟友将遭受\"巨大破坏\"。同日，伊朗革命卫队被指在霍尔木兹海峡击中一艘拖船，造成1人受伤。[日期核验: 半岛电视台/战争研究所 10月18日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/10/18/iran-war-live-tankers-hit-in-hormuz-israeli-settlers-attack-eu-diplomats",
+              "name": "半岛电视台",
+              "priority": 1
+            },
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-18-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "date_id": "d231",
       "date_label": "10月17日",
