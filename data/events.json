@@ -1,9 +1,274 @@
 {
   "version": "1.0",
-  "extracted_at": "2026-11-29 18:56:49",
-  "total_days": 224,
-  "total_events": 634,
+  "extracted_at": "2026-11-29 18:58:56",
+  "total_days": 231,
+  "total_events": 647,
   "events": [
+    {
+      "date_id": "d231",
+      "date_label": "10月17日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗称超级油轮触雷起火，海峡仍关闭",
+          "content": "10月17日，伊朗革命卫队称，一艘载有200多万桶石油的超级油轮在霍尔木兹海峡\"未经授权航线\"触雷，发生\"巨大爆炸\"和\"猛烈火灾\"。革命卫队称该船关闭了定位和雷达系统，并称\"霍尔木兹海峡已关闭\"。法尔斯通讯社发布视频显示油轮起火。美国中央司令部则称，海峡由美国和地区伙伴控制，仍对商业开放。[日期核验: 欧洲新闻台 10月17日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://www.euronews.com/2026/10/17/super-tanker-ablaze-after-striking-mine-in-strait-of-hormuz-irgc-says",
+              "name": "欧洲新闻台",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/10/17/draft-2",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "沙特拦截4架胡塞无人机，也门平民伤亡上升",
+          "content": "10月17日，沙特联合部队称在利雅得、东部省和南部省拦截4架疑似胡塞无人机；此前一天，沙特民防部门对哈米什穆谢特、阿布哈和吉赞发布警报。胡塞称沙特空袭也门达马尔省阿尔村，造成3名儿童死亡、十余人受伤。胡塞卫生部门称，自9月战斗重启以来，胡塞控制区已有124人死亡。[日期核验: 战争研究所 10月17日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-17-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d230",
+      "date_label": "10月16日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "也门政府军夺回杜巴布机场",
+          "content": "10月16日，也门政府军重新控制红海沿岸平原的杜巴布机场，并继续在马里布省沿通往萨那的主要公路向北、向西推进。胡塞武装则使用模仿式通信欺骗，干扰也门政府军的指挥控制。美国战争研究所称，政府军需保住瓦齐亚和马达里巴地区的阵地，防止胡塞迂回包抄杜巴布机场。[日期核验: 战争研究所 10月16日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-16-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗在朱拜勒东北海域袭击两艘油轮",
+          "content": "10月16日，伊朗革命卫队海军在沙特朱拜勒东北约68至78海里处袭击两艘油轮，其中一艘被不明弹药击中，另一艘遭小艇发射的火箭弹袭击。革命卫队称两船触雷，但美国战争研究所认为，使用小艇和火箭弹说明伊朗在美军摧毁其海岸雷达后仍受目标探测能力限制。袭击发生在霍尔木兹海峡以外，是伊朗10月9日警告将在\"整个地区\"追查违规船舶后的最新行动。[日期核验: 战争研究所 10月17日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-17-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d229",
+      "date_label": "10月15日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞袭击亚丁等城市，地对空导弹击中沙特战机",
+          "content": "10月15日，胡塞武装用导弹和无人机袭击亚丁等也门政府控制城市，目标包括亚丁国际机场附近的政府军武器库。胡塞还发射一枚地对空导弹击中一架沙特战机，但未将其击落。分析人士称，胡塞袭击城市旨在削弱也门政府的合法性，并可能干扰政府军反攻。[日期核验: 战争研究所 10月15日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-15-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "内政",
+          "tag": "political-tag",
+          "title": "伊拉克议会批准民兵背景人物出任部长",
+          "content": "10月15日，伊拉克议会投票批准若干伊朗支持的伊拉克民兵人物出任三个部长职位和一名副总理，完成政府组阁。此前美国要求伊拉克解除民兵武装，但民兵拒绝缴械，并将最后期限推迟至2027年6月。分析人士称，这一任命显示伊朗在伊拉克政治中的影响力仍然稳固。[日期核验: 战争研究所 10月15日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-15-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d228",
+      "date_label": "10月14日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "两艘货船在霍尔木兹海峡沉没",
+          "content": "10月14日，两艘新加坡注册货船在霍尔木兹海峡被不明弹药击中，其中集装箱船\"GFS Pride\"号起火后沉没，21名船员全部安全撤离；另一艘散货船也沉没。伊朗革命卫队称，一艘载有2500个集装箱的货船在\"非法航线\"触雷沉没，这是战争爆发以来伊朗首次报告船舶触雷沉没。新加坡海事及港务管理局称袭击\"无端且违反国际法\"。[日期核验: 美联社/半岛电视台 10月14日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-israel-palestinians-iran-october-14-2026-7e2c57a29fd5c3afc7ffe0cf63954bf3",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/10/14/iran-steps-up-hormuz-surveillance-attacks-soar-oil-flows-crash-again",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞袭击沙特阿美达兰总部",
+          "content": "10月14日，胡塞武装袭击沙特阿美石油公司位于达兰的总部，击中高管办公楼层，未造成人员伤亡。目击者称利雅得当天再次听到爆炸声。沙特称拦截两枚射向利雅得的弹道导弹。胡塞表示将继续打击此类设施。利雅得国王哈立德国际机场自10月10日遇袭后关闭，直至10月17日。[日期核验: 美联社 10月14日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/mideast-israel-palestinians-iran-october-14-2026-7e2c57a29fd5c3afc7ffe0cf63954bf3",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d227",
+      "date_label": "10月13日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "军事",
+          "tag": "major-tag",
+          "title": "伊朗以幕后威胁和武器试射阻止美国恢复军事行动",
+          "content": "10月13日，据美国战争研究所报告，伊朗正通过向美国及地区盟友发出幕后威胁，同时试射无人机、导弹和防空系统，以阻止美国恢复军事行动。伊朗官员对阿拉伯官员和调解人警告，若冲突重启，伊朗将\"更激进地\"打击美军和海军舰艇。伊朗还向地区官员表示，任何新的美国打击都将招致全地区范围的报复。[日期核验: 战争研究所 10月13日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-13-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "沙特打击胡塞石油燃料设施",
+          "content": "10月13日，沙特打击胡塞武装在也门的石油和燃料储存及运输设施，可能加剧胡塞的经济危机并限制其军事行动能力。胡塞随后继续威胁和袭击沙特民用基础设施，包括机场和能源设施。分析人士称，沙特试图通过打击燃料链削弱胡塞的持续作战能力。[日期核验: 战争研究所 10月13日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-13-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d226",
+      "date_label": "10月12日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "胡塞完成对塔伊兹市的包围",
+          "content": "10月12日，胡塞武装完成对塔伊兹市的包围，控制了该市西郊的有利地形和道路。也门政府军随后试图在塔伊兹西部和拉赫季省高地阻击胡塞，防止其进一步威胁亚丁。美国战争研究所称，胡塞的包围使塔伊兹市政府军在后勤和阵地上陷入被动。[日期核验: 战争研究所 10月17日报告]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://understandingwar.org/research/middle-east/iran-update-october-17-2026/",
+              "name": "战争研究所",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date_id": "d225",
+      "date_label": "10月11日",
+      "events": [
+        {
+          "time": "全天",
+          "category": "外交",
+          "tag": "major-tag",
+          "title": "伊朗称美国回应\"不足\"，威胁打击地区数据中心与电缆",
+          "content": "10月11日，伊朗最高国家安全委员会秘书雷扎伊称，美国对伊朗七点方案的回应\"不足\"，伊朗已不再回应美方，华盛顿必须澄清若干问题。他称美方接受了部分条件，但其他条件仍不明确。雷扎伊还威胁，若高强度战斗重启，伊朗将打击地区内的\"电缆、数据中心、人工智能设施和其他目标\"。伊朗革命卫队海军同日警告，关闭导航和识别系统通过海峡的船舶将被\"视为敌对\"。[日期核验: 美联社/半岛电视台 10月11日]",
+          "major": true,
+          "verification_status": "verified",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/saudi-arabia-houthis-netanyahu-october-11-2026-baa06588f3ebe6dad93695581f68d3c1",
+              "name": "美联社",
+              "priority": 1
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/10/11/hormuz-attacks-intensify-as-efforts-to-end-war-on-iran-stall",
+              "name": "半岛电视台",
+              "priority": 1
+            }
+          ]
+        },
+        {
+          "time": "全天",
+          "category": "代理人",
+          "tag": "major-tag",
+          "title": "利雅得机场再次遇袭，1死11伤",
+          "content": "10月11日，一枚弹药击中利雅得国王哈立德国际机场的客运航站楼，造成1名巴基斯坦籍人员死亡、11人受伤。该机场自10月10日遭导弹袭击（12死300余伤）后一直关闭，5天内已4次遇袭。胡塞武装宣称对袭击负责，并警告各国重视飞越沙特领空的风险。沙特尚未确认最新伤亡细节。[日期核验: 美联社 10月11日]",
+          "major": true,
+          "verification_status": "single_authoritative",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/saudi-arabia-houthis-netanyahu-october-11-2026-baa06588f3ebe6dad93695581f68d3c1",
+              "name": "美联社",
+              "priority": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "date_id": "d224",
       "date_label": "10月10日",
