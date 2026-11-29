@@ -356,6 +356,41 @@
         .stat-status-mid { color: var(--text-secondary); }
         html[data-theme="dark"] .stat-status-warn { color: var(--primary-light); }
 
+        /* 当前战局状态（一句话） */
+        .current-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin: 14px auto 0;
+            padding: 8px 16px;
+            max-width: min(92%, 760px);
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            color: var(--text-secondary);
+            font-size: 13px;
+            line-height: 1.5;
+            text-align: left;
+            box-shadow: 0 1px 2px var(--shadow);
+            position: relative;
+            z-index: 1;
+        }
+        .current-status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #e6a23c;
+            flex: 0 0 auto;
+        }
+        .current-status-label {
+            color: var(--text);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        @media (max-width: 640px) {
+            .current-status { border-radius: 14px; padding: 8px 12px; font-size: 12px; }
+        }
+
         .peace-banner {
             display: flex;
             align-items: center;
@@ -5439,7 +5474,7 @@
         html[data-theme="dark"] body.skin-neumorph .belligerent-label { color: #E8E4DC; }
 
         </style>
-    <script src="js/timeline-loader.js?v=20260808a"></script>
+    <script src="js/timeline-loader.js?v=20261129a"></script>
 
     <!-- Leaflet 地图 JS -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
@@ -5490,6 +5525,11 @@
             </div>
             <h1>伊朗-以色列冲突事件时间轴</h1>
             <div class="subtitle">加载中...</div>
+            <div class="current-status" id="currentStatus" style="display:none;">
+                <span class="current-status-dot" aria-hidden="true"></span>
+                <span class="current-status-label">当前状态</span>
+                <span id="currentStatusText"></span>
+            </div>
             <div class="update-info">
                 <span class="update-time" id="update-time">📅 最后更新：加载中...</span>
                 <span class="update-stats" id="update-stats">📊 已收录 ... 条权威事件</span>
