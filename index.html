@@ -358,20 +358,20 @@
 
         /* 当前战局状态（一句话） */
         .current-status {
-            display: inline-flex;
+            display: flex;
+            width: fit-content;
             align-items: center;
             gap: 8px;
-            margin: 14px auto 0;
+            margin: 12px auto 0;
             padding: 8px 16px;
             max-width: min(92%, 760px);
-            background: var(--card-bg);
-            border: 1px solid var(--border);
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.22);
             border-radius: 999px;
-            color: var(--text-secondary);
+            color: rgba(255,255,255,0.92);
             font-size: 13px;
             line-height: 1.5;
             text-align: left;
-            box-shadow: 0 1px 2px var(--shadow);
             position: relative;
             z-index: 1;
         }
@@ -383,7 +383,7 @@
             flex: 0 0 auto;
         }
         .current-status-label {
-            color: var(--text);
+            color: #fff;
             font-weight: 600;
             white-space: nowrap;
         }
@@ -5474,7 +5474,7 @@
         html[data-theme="dark"] body.skin-neumorph .belligerent-label { color: #E8E4DC; }
 
         </style>
-    <script src="js/timeline-loader.js?v=20261129a"></script>
+    <script src="js/timeline-loader.js?v=20261129b"></script>
 
     <!-- Leaflet 地图 JS -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
